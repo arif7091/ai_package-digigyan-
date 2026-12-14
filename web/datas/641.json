@@ -1,0 +1,957 @@
+{
+  "PR_BOOK_ID": 641,
+  "PR_CATEGORY": "Excellent Series",
+  "PR_CLASS": "1st",
+  "PR_SUBJECT": "Computer",
+  "PR_NAME": "Mr. Computer",
+  "PR_ICON": "media/digigyan/book_image/Computer-1.jpg",
+  "PR_TG_DATA": [
+    {
+      "TG_QUESTIONS": {
+        "Chapter_list": [
+          {
+            "Chapter_name": "Ch-1. Introduction of Computer",
+            "Questions_type": [
+              {
+                "type": "Tick the correct answers",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "Machines are made by",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a)to save electricity | B) (b) man | C) (c) god | D) (d) None of these",
+                    "Answer": "(b) man"
+                  },
+                  {
+                    "Title": "Machines work",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a) slowly | B) (b) fast | C) (c) lazily | D) (d) All of these",
+                    "Answer": "(b) fast"
+                  },
+                  {
+                    "Title": "A computer runs on",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a)electricity | B) (b) petrol | C) (c) CNG | D) (d) None of these",
+                    "Answer": "(a) electricity"
+                  },
+                  {
+                    "Title": "Computer is used for",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a)playing games | B) (b) solving sums | C) (c) drawing pictures | D) (d) All of these",
+                    "Answer": "(d) All of these"
+                  },
+                  {
+                    "Title": "Computer is used in",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a)hospital | B) (b) airport | C) (c) school | D) (d) All of these",
+                    "Answer": "(d) All of these"
+                  }
+                ]
+              },
+              {
+                "type": "True or False",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "Man has made machines.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "\u221a"
+                  },
+                  {
+                    "Title": "The television is also a machine.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "\u221a"
+                  },
+                  {
+                    "Title": "Machines make our work slow.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "X"
+                  },
+                  {
+                    "Title": "Machine runs on power.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "\u221a"
+                  },
+                  {
+                    "Title": "Electricity is required to change the battery of our mobile.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "\u221a"
+                  }
+                ]
+              },
+              {
+                "type": "Fill in the blanks",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "We can _____ to music on a computer.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "Listen"
+                  },
+                  {
+                    "Title": "Machines are _____ made things.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "Man"
+                  },
+                  {
+                    "Title": "A computer is an _____ device.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "Electronic"
+                  },
+                  {
+                    "Title": "The computer works faster than _____ .",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "Humans"
+                  },
+                  {
+                    "Title": "Machines need _____ to run.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "Power"
+                  }
+                ]
+              },
+              {
+                "type": "Long answer type questions",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "What are the functions of computer?",
+                    "Header": "Answer the questions given below.",
+                    "Option": "",
+                    "Answer": "(1) To entertain us by playing games,drawing pictures etc. (2) For writing things without using paper  etc."
+                  },
+                  {
+                    "Title": "Write the names of any three machines.",
+                    "Header": "Answer the questions given below.",
+                    "Option": "",
+                    "Answer": "The Names of three machines are : (a) Train (b) Mobile (c) Fan"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Chapter_name": "Ch-2.  Computer and Its Peripherals",
+            "Questions_type": [
+              {
+                "type": "Tick the correct answers",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "Monitor looks like a",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a)video game | B) (b) TV screen | C) (c) calculator | D) (d) None of these",
+                    "Answer": "(b) TV screen"
+                  },
+                  {
+                    "Title": "Keyboard is used to",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a)write letters | B) (b) cook food | C) (c) store data | D) (d) None of these",
+                    "Answer": "(a) write letters"
+                  },
+                  {
+                    "Title": "CPU is called the _____________ of the computer.",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a)brain | B) (b) kidney | C) (c) heart | D) (d) eye",
+                    "Answer": "(a) brain"
+                  },
+                  {
+                    "Title": "It helps us to print our document on the sheet of paper.",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a)CPU | B) (b) UPS | C) (c) Mouse | D) (d) Printer",
+                    "Answer": "(d) Printer"
+                  },
+                  {
+                    "Title": "Which one of the following is used to play video game on the computer?",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a)UPS | B) (b) CPU | C) (c) Joystick | D) (d) None of these",
+                    "Answer": "(c) Joystick"
+                  }
+                ]
+              },
+              {
+                "type": "True or False",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "The monitor screen looks like a television screen.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "\u221a"
+                  },
+                  {
+                    "Title": "UPS is the brain of the computer.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "X"
+                  },
+                  {
+                    "Title": "The CPU tells the computer what to do.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "\u221a"
+                  },
+                  {
+                    "Title": "Mouse has a small ball which moves the mouse pointer on the screen.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "\u221a"
+                  },
+                  {
+                    "Title": "onitor is used to move the cursor.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "X"
+                  }
+                ]
+              },
+              {
+                "type": "Fill in the blanks",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "_____ is the central part of the computer.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "CPU"
+                  },
+                  {
+                    "Title": "Keyboard has both small and big buttons which are called as _____ .",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "Keys"
+                  },
+                  {
+                    "Title": "_____ is used to play video games on the computer.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "Joystick"
+                  },
+                  {
+                    "Title": "_____ stands for Uninterrupted Power Supply.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "UPS"
+                  },
+                  {
+                    "Title": "_____ is used to print our document on the sheet of paper.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "Printer"
+                  }
+                ]
+              },
+              {
+                "type": "Long answer type questions",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "What is the use of a keyboard?",
+                    "Header": "Answer the questions given below",
+                    "Option": "",
+                    "Answer": "Keyboard is used to type letters and numbers."
+                  },
+                  {
+                    "Title": "What do you mean by CPU?",
+                    "Header": "Answer the questions given below",
+                    "Option": "",
+                    "Answer": "CPU is the central part of Computer, which tells the computer what to do."
+                  },
+                  {
+                    "Title": "What is the use of an UPS?",
+                    "Header": "Answer the questions given below",
+                    "Option": "",
+                    "Answer": "UPS helps us to save our work, when the electricity is cut."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Chapter_name": "Ch-3 The Mouse",
+            "Questions_type": [
+              {
+                "type": "Tick the correct answers",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "Position the mouse on the ____________ side of the keyboard.",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a)right | B) (b) left | C) (c)top | D) (d) down",
+                    "Answer": "(a) right"
+                  },
+                  {
+                    "Title": "Which one of the following button is used to select and click the objects on the monitor?",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a)Right | B) (b) left | C) (c) Scroll | D) (d) None of these",
+                    "Answer": "(b) left"
+                  },
+                  {
+                    "Title": "Which one of the following button is used to move the cursor in any direction on the monitor?",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a)Left | B) (b) Right | C) (c) Scroll | D) (d) None of these",
+                    "Answer": "(c) Scroll"
+                  },
+                  {
+                    "Title": "The very small moving arrow coming on the monitor is called ____________. <br />",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a)cursor | B) (b) scroll | C) (c) clicking | D) (d) None of these",
+                    "Answer": "(a) cursor"
+                  },
+                  {
+                    "Title": "A mouse is an ____________ device.",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a)output | B) (b) scroll | C) (c) input | D) (d) None of these",
+                    "Answer": "(c) input"
+                  }
+                ]
+              },
+              {
+                "type": "True or False",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "A mouse is an output device.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "X"
+                  },
+                  {
+                    "Title": "A mouse is used to select an open program.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "X"
+                  },
+                  {
+                    "Title": "Scroll is used to move the objects on the monitor.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "X"
+                  }
+                ]
+              },
+              {
+                "type": "Fill in the blanks",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "The mouse is also known as the _____ device.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "Pointing"
+                  },
+                  {
+                    "Title": "Clicking means to press and release the _____ button.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "Mouse"
+                  },
+                  {
+                    "Title": "We click the mouse button _____ quickly in double clicking.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "twice"
+                  },
+                  {
+                    "Title": "The _____ that we see on the monitor's called mouse pointer.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "Arrow"
+                  },
+                  {
+                    "Title": "Mouse pointer is also known as _____ .",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "Cursor"
+                  }
+                ]
+              },
+              {
+                "type": "Long answer type questions",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "What is a mouse?",
+                    "Header": "Answer the questions given below.",
+                    "Option": "",
+                    "Answer": "A mouse is an input device."
+                  },
+                  {
+                    "Title": "Write the use of scroll wheel.",
+                    "Header": "Answer the questions given below.",
+                    "Option": "",
+                    "Answer": "Scroll wheel is used to move the cursor in any direction."
+                  },
+                  {
+                    "Title": "What do you understand by mouse pointer?",
+                    "Header": "Answer the questions given below.",
+                    "Option": "",
+                    "Answer": "The moving arrow on the monitor, is known as mouse pointer."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Chapter_name": "Ch-4.  The Keyboard",
+            "Questions_type": [
+              {
+                "type": "Tick the correct answers",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "A standard keyboard has ____________ keys.",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a)108 | B) (b) 114 | C) (c) 104 | D) (d) 110",
+                    "Answer": "(c) 104"
+                  },
+                  {
+                    "Title": "Which one of the following keys used for typing numbers?",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a)Numeric | B) (b) Cursor | C) (c) Enter | D) (d) None of these",
+                    "Answer": "(a)Numeric"
+                  },
+                  {
+                    "Title": "hich one of the following is the longest key?",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a)Caps Lock key | B) (b) Spacebar key | C) (c) Enter key | D) (d) None of these",
+                    "Answer": "(b) Spacebar key"
+                  },
+                  {
+                    "Title": "__________key is used to move the cursor to the next line while typing.",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a)Spacebar | B) (b) Alphabet | C) (c) Numeric | D) (d) Enter",
+                    "Answer": "(d) Enter"
+                  },
+                  {
+                    "Title": "To type capital letters we use",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a)Spacebar key | B) (b) Alphabet key | C) (c) Numeric key | D) (d) Caps Lock key",
+                    "Answer": "(d) Caps Lock key"
+                  }
+                ]
+              },
+              {
+                "type": "True or False",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "he longest key on the keyboard is the Spacebar key.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "\u221a"
+                  },
+                  {
+                    "Title": "Arrow keys are used for typing numbers.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "X"
+                  },
+                  {
+                    "Title": "Caps Lock are used to type capital letters.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "\u221a"
+                  },
+                  {
+                    "Title": "There are 125 keys on a standard keyboard.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "X"
+                  },
+                  {
+                    "Title": "Function keys are used for special functions.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "\u221a"
+                  }
+                ]
+              },
+              {
+                "type": "Fill in the blanks",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "We write words or sentences using _____ keys.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "Alphabet"
+                  },
+                  {
+                    "Title": "We use _____ keys to type numbers.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "Numeric"
+                  },
+                  {
+                    "Title": "The _____ keys are marked from F1 to F12.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "Function"
+                  },
+                  {
+                    "Title": "Enter key moves the _____ to the next line.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "Cursor"
+                  },
+                  {
+                    "Title": "The _____ key is the longest one on the keyboard.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "Spacebar"
+                  }
+                ]
+              },
+              {
+                "type": "Long answer type questions",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "Why do we need a keyboard?",
+                    "Header": "Answer the questions given below.",
+                    "Option": "",
+                    "Answer": "We need a keyboard for typing."
+                  },
+                  {
+                    "Title": "What is the use of enter key?",
+                    "Header": "Answer the questions given below.",
+                    "Option": "",
+                    "Answer": "Enter key is used to move the cursor to the next line."
+                  },
+                  {
+                    "Title": "What is the use of Caps Lock key?",
+                    "Header": "Answer the questions given below.",
+                    "Option": "",
+                    "Answer": "Caps Lock key is used to type the capital letters."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Chapter_name": "Ch-5.  Switch On and Off Computer",
+            "Questions_type": [
+              {
+                "type": "Tick the correct answers",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "While switching ON the computer first step is to",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a) switch on CPU | B) (b) switch on Mains | C) (c) remove covers | D) (d) None of these",
+                    "Answer": "(b) switch on Mains"
+                  },
+                  {
+                    "Title": "The computer takes some time after the monitor is switched ON, it is called",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a) Booting - U | B) (b) Shut down | C) (c) Start | D) (d) None of these",
+                    "Answer": "(a) Booting - U"
+                  },
+                  {
+                    "Title": "Arrow pointer on the computer screen denotes that",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a) it is busy | B) (b) it is ready | C) (c) it had lost its data | D) (d) None of these",
+                    "Answer": "(b) it is ready"
+                  },
+                  {
+                    "Title": "After we should _______________ cover the computer when we switch it OFF.",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a) 10\u201315 min | B) (b) evening time | C) (c) 1\u20132 days | D) (d) 2 hrs",
+                    "Answer": "(a) 10\u201315 min"
+                  },
+                  {
+                    "Title": "_________ pointer denotes that the computer is ready to start the work.",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a) Shift | B) (b) Caps Lock | C) (c) Arrow | D) (d) Alphabet",
+                    "Answer": "(c) Arrow"
+                  }
+                ]
+              },
+              {
+                "type": "True or False",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "UPS is also known as uninterrupted power source.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "X"
+                  },
+                  {
+                    "Title": "When hourglass is seen, it means our computer is now ready to start our work.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "X"
+                  },
+                  {
+                    "Title": "Computer should be covered back after 10\u201315 minutes of finishing the work.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "X"
+                  },
+                  {
+                    "Title": "Always switch ON the computer from UPS.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "X"
+                  },
+                  {
+                    "Title": "We should follow step by step procedures for switching ON and switching OFF the computer.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "\u221a"
+                  }
+                ]
+              },
+              {
+                "type": "Fill in the blanks",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "UPS is an electrical device that provides emergency power _____ .",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "Back-up"
+                  },
+                  {
+                    "Title": "_____  pointer denotes that the computer is busy and we have to wait for some time.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "Hour-glass"
+                  },
+                  {
+                    "Title": "To work on the computer, we should switch it _____  properly.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "ON"
+                  },
+                  {
+                    "Title": "_____ pointer denotes that the computer is now ready to start the work.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "Arrow"
+                  },
+                  {
+                    "Title": "After finishing the work on it, it should be switch _____  properly.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "Off"
+                  }
+                ]
+              },
+              {
+                "type": "Long answer type questions",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "Why should we follow the step by step procedure for switching ON and OFF computer?",
+                    "Header": "Answer the questions given below.",
+                    "Option": "",
+                    "Answer": "To avoid any harm, we should follow the procedure."
+                  },
+                  {
+                    "Title": "What is 'Booting-Up'?",
+                    "Header": "Answer the questions given below.",
+                    "Option": "",
+                    "Answer": "When we switch ON the monitor, it takes some time to show the main screen. This is called \u2018Booting-up\u2019."
+                  },
+                  {
+                    "Title": "What is the use of a UPS?",
+                    "Header": "Answer the questions given below.",
+                    "Option": "",
+                    "Answer": "U.P.S. helps us to save our work, when the electricity is cut."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Chapter_name": "Ch-6.  Do's and Don't of Computer",
+            "Questions_type": [
+              {
+                "type": "Tick the correct answers",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "We should enter the computer room",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a) in a queue | B) (b)with a crowd | C) (c) shouting and fighting | D) (d) None of these",
+                    "Answer": "(a) in a queue"
+                  },
+                  {
+                    "Title": "Computers should be covered when not in use",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a) to avoid dust | B) (b) to save electricity | C) (c) to save time | D) (d) to waste time",
+                    "Answer": "(a) to avoid dust"
+                  },
+                  {
+                    "Title": "Electrical wires of the computer",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a) should not be touched | B) (b) can be used as rope | C) (c) can be cut for other use | D) (d) None of these",
+                    "Answer": "(a) should not be touched"
+                  },
+                  {
+                    "Title": "Computer should be switched OFF when not in use",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a) to save electricity | B) (b) to save from heat | C) (c) to save from harassment | D) (d) to save time",
+                    "Answer": "(a) to save electricity"
+                  },
+                  {
+                    "Title": "Open your shoes before entering a computer room",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a) to maintain cleanliness | B) (b) to harass everyone | C) (c) to waste time | D) (d) to save time",
+                    "Answer": "(a) to maintain cleanliness"
+                  }
+                ]
+              },
+              {
+                "type": "True or False",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "Maintain a queue to enter in the computer room.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "\u221a"
+                  },
+                  {
+                    "Title": "Computers should always be switched ON when not in use.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "X"
+                  },
+                  {
+                    "Title": "Never keep the eatable items on the computer table.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "\u221a"
+                  },
+                  {
+                    "Title": "Use water to clean the parts of computer.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "X"
+                  },
+                  {
+                    "Title": "Do not cover computer or any of its parts when it is in use, it generates light.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "\u221a"
+                  }
+                ]
+              },
+              {
+                "type": "Fill in the blanks",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "We should maintain a _____ while we enter in computer room.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "queue"
+                  },
+                  {
+                    "Title": "We should keep _____ in computer room.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "silence"
+                  },
+                  {
+                    "Title": "We should never touch _____ wires.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "electrical"
+                  },
+                  {
+                    "Title": "Never _____ or _____ on the computer table.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "drink, eat"
+                  },
+                  {
+                    "Title": "Never _____ the computer when it is in use.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "cover"
+                  }
+                ]
+              },
+              {
+                "type": "Long answer type questions",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "Why should the computer be covered properly when not in use?",
+                    "Header": "Answer the questions given below.",
+                    "Option": "",
+                    "Answer": "To keep computer dust free, it should be covered."
+                  },
+                  {
+                    "Title": "Should we make noise in a computer room?",
+                    "Header": "Answer the questions given below.",
+                    "Option": "",
+                    "Answer": "No, we should not make noise."
+                  },
+                  {
+                    "Title": "How can we keep our computer clean?",
+                    "Header": "Answer the questions given below.",
+                    "Option": "",
+                    "Answer": "To keep our computer clean, it should be covered properly."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Chapter_name": "Ch-7. Drawing and Colouring",
+            "Questions_type": [
+              {
+                "type": "Tick the correct answers",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "Brush tool makes the line",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a) thicker | B) (b) thinner | C) (c) deleted | D) (d) None of these",
+                    "Answer": "(a) thicker"
+                  },
+                  {
+                    "Title": "Using eraser we can _____________ our drawings.",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a) draw | B) (b) erase | C) (c) colour | D) (d) None of these",
+                    "Answer": "(b) erase"
+                  },
+                  {
+                    "Title": "For stopping your drawing leave your _____________ button.",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a) monitor | B) (b) mouse | C) (c) colours | D) (d) CPU",
+                    "Answer": "(b) mouse"
+                  },
+                  {
+                    "Title": "ADesired shape can be selected from _____________ box.",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a) shape | B) (b) tool | C) (c) color | D) (d) view",
+                    "Answer": "(a) shape"
+                  },
+                  {
+                    "Title": "Paint program is used to _____________",
+                    "Header": "Tick (\u221a) the correct options.",
+                    "Option": "A) (a) solve our sums | B) (b) draw and colour | C) (c) play games | D) (d) watch movies",
+                    "Answer": "(b) draw and colour"
+                  }
+                ]
+              },
+              {
+                "type": "True or False",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "For stopping the drawing, the mouse should be released.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "\u221a"
+                  },
+                  {
+                    "Title": "Drawing can also be coloured in paint program.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "\u221a"
+                  },
+                  {
+                    "Title": "Paint program is used to play games.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "X"
+                  },
+                  {
+                    "Title": "Instead of selecting pencil tool, you need to select brush tool.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "X"
+                  },
+                  {
+                    "Title": "There are many tools present on the ribbon which can help in drawing.",
+                    "Header": "Tick (\u221a) for the true statements and cross (X) for the false statements.",
+                    "Option": "",
+                    "Answer": "\u221a"
+                  }
+                ]
+              },
+              {
+                "type": "Fill in the blanks",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "Brush tool is _____ than pencil tool.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "Thicker"
+                  },
+                  {
+                    "Title": "Many options of brushes come when you click on _____ .",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "Brushes"
+                  },
+                  {
+                    "Title": "Shape box located in the _____ of the top paint page.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "Centre"
+                  },
+                  {
+                    "Title": "The selected colour will be filled _____ the shape.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "inside"
+                  },
+                  {
+                    "Title": "Release the _____ button if you want to stop erasing.",
+                    "Header": "Fill in the blanks with suitable words given in the box below.",
+                    "Option": "",
+                    "Answer": "mouse"
+                  }
+                ]
+              },
+              {
+                "type": "Long answer type questions",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "WWhich program is used for drawing and colouring?",
+                    "Header": "Answer the questions given below.",
+                    "Option": "",
+                    "Answer": "Paint Program."
+                  },
+                  {
+                    "Title": "How will you find the paint page?",
+                    "Header": "Answer the questions given below.",
+                    "Option": "",
+                    "Answer": "To Find Paint :(1) Click on Start button (2) Click on the All programs (3) Now select Accessories (4) Select Paint"
+                  },
+                  {
+                    "Title": "What is the difference between brush tool and pencil tool?",
+                    "Header": "Answer the questions given below.",
+                    "Option": "",
+                    "Answer": "Brush tool is thicker than pencil tool."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

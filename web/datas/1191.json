@@ -1,0 +1,809 @@
+{
+  "PR_BOOK_ID": 1723,
+  "PR_CATEGORY": "New Covenant Publications",
+  "PR_CLASS": "1st",
+  "PR_SUBJECT": "Computer",
+  "PR_NAME": "Click and Learn - 1",
+  "PR_ICON": "./media/cover-page/1764144374514-512a2c0c-cabf-4b9f-9f39-5a3fb516fac0_1_RGlFmiE.jpg",
+  "PR_TG_DATA": [
+    {
+      "TG_QUESTIONS": {
+        "Chapter_list": [
+          {
+            "Chapter_name": "Ch - 1. My Computer",
+            "Questions_type": [
+              {
+                "type": "Fill in the blanks",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "_____ E _____ B _____ A _____D<br><img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch1_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Write the missing letters in the boxes to complete them.",
+                    "Option": "",
+                    "Answer": "K,Y,O,R,D"
+                  },
+                  {
+                    "Title": "P _____ I _____ T  E _____<br><img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch1_que_a2.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Write the missing letters in the boxes to complete them.",
+                    "Option": "",
+                    "Answer": "R,I,N,R"
+                  },
+                  {
+                    "Title": "_____ O U _____ E<br><img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch1_que_a3.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Write the missing letters in the boxes to complete them.",
+                    "Option": "",
+                    "Answer": "M,S"
+                  },
+                  {
+                    "Title": "_____ P_____A K _____ _____S<br><img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch1_que_a4.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Write the missing letters in the boxes to complete them.",
+                    "Option": "",
+                    "Answer": "S,E,E,R"
+                  },
+                  {
+                    "Title": "M _____ N _____T _____R<br><img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch1_que_a5.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Write the missing letters in the boxes to complete them.",
+                    "Option": "",
+                    "Answer": "O,I,O"
+                  },
+                  {
+                    "Title": "We can listen to _____on a computer.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "music"
+                  },
+                  {
+                    "Title": "Keyboard has many  _____to type letters/words.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "keys"
+                  },
+                  {
+                    "Title": "_____ is used to point and select things on the computer screen.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "Mouse"
+                  },
+                  {
+                    "Title": "CPU stands for _____Processing Unit.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "central"
+                  },
+                  {
+                    "Title": "A  _____is a machine that shows us time.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "clock"
+                  }
+                ]
+              },
+              {
+                "type": "True or False",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "CPU is the brain of computer.",
+                    "Header": "True/False",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "Keyboard can print pictures or words.",
+                    "Header": "True/False",
+                    "Option": "",
+                    "Answer": "F"
+                  },
+                  {
+                    "Title": "Machines are man-made things",
+                    "Header": "True/False",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "On a computer, you can play games.",
+                    "Header": "True/False",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "The monitor looks like a television",
+                    "Header": "True/False",
+                    "Option": "",
+                    "Answer": "T"
+                  }
+                ]
+              },
+              {
+                "type": "Match the following",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch1_que_b1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Match the following.",
+                    "Option": "",
+                    "Answer": "Monitor"
+                  },
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch1_que_b2.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Match the following.",
+                    "Option": "",
+                    "Answer": "Keyboard"
+                  },
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch1_que_b3.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Match the following.",
+                    "Option": "",
+                    "Answer": "Speakers"
+                  },
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch1_que_b4.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Match the following.",
+                    "Option": "",
+                    "Answer": "CPU"
+                  },
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch1_que_b5.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Match the following.",
+                    "Option": "",
+                    "Answer": "Mouse"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Chapter_name": "Ch - 2. Uses of a Computer",
+            "Questions_type": [
+              {
+                "type": "Tick the correct answers",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "Which of the following devices is required to listen to music?",
+                    "Header": "Tick (\u2713) the correct option.",
+                    "Option": "A) (a) Speakers | B) (b) Microphone | C) (c) Printer | D) (d) Mouse",
+                    "Answer": "(a) Speakers"
+                  },
+                  {
+                    "Title": "In banks, computer is used for \u2026\u2026\u2026\u2026\u2026.....",
+                    "Header": "Tick (\u2713) the correct option.",
+                    "Option": "A) (a) keeping the bank safe | B) (b) keeping account records | C) (c) keeping bank clean | D) (d) none of these",
+                    "Answer": "(b) keeping account records"
+                  },
+                  {
+                    "Title": "We can write _____on a computer.",
+                    "Header": "Tick (\u2713) the correct option.",
+                    "Option": "A) (a) poems | B) (b) pictures | C) (c) drawings | D) (d) none of the above",
+                    "Answer": "(a) poems"
+                  },
+                  {
+                    "Title": "Which machine is used to book tickets online?",
+                    "Header": "Tick (\u2713) the correct option.",
+                    "Option": "A) (a) ATM | B) (b) Computer | C) (c) Refrigerator | D) (d) Washing Machine",
+                    "Answer": "(b) Computer"
+                  },
+                  {
+                    "Title": "Which of the following devices is required to write or type on the computer?",
+                    "Header": "Tick (\u2713) the correct option.",
+                    "Option": "A) (a) Speakers | B) (b) Keyboard | C) (c) Printer | D) (d) Mouse",
+                    "Answer": "(b) Keyboard"
+                  }
+                ]
+              },
+              {
+                "type": "Fill in the blanks",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "We can do many calculations on a_____.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "computer"
+                  },
+                  {
+                    "Title": "Computers are used in offices to do_____.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "calculations"
+                  },
+                  {
+                    "Title": "Computers are used for_____in shopping malls",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "billing"
+                  },
+                  {
+                    "Title": "At airports, computers are used for_____booking.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "ticket"
+                  },
+                  {
+                    "Title": "Computers are used in hospitals to keep records of _________.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "patients"
+                  }
+                ]
+              },
+              {
+                "type": "True or False",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "You cannot play games on a computer.",
+                    "Header": "True/False",
+                    "Option": "",
+                    "Answer": "F"
+                  },
+                  {
+                    "Title": "A computer is used only at home",
+                    "Header": "True/False",
+                    "Option": "",
+                    "Answer": "F"
+                  },
+                  {
+                    "Title": "A computer can be used for watching movies.",
+                    "Header": "True/False",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "Computers are used at post offices.",
+                    "Header": "True/False",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "We can store information on computers.",
+                    "Header": "True/False",
+                    "Option": "",
+                    "Answer": "T"
+                  }
+                ]
+              },
+              {
+                "type": "Miscellaneous",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "Drawing",
+                    "Header": "Tick (\u2713) the activities that you can do on the computer and cross the others.",
+                    "Option": "",
+                    "Answer": "\u2713"
+                  },
+                  {
+                    "Title": "Sleeping",
+                    "Header": "Tick (\u2713) the activities that you can do on the computer and cross the others.",
+                    "Option": "",
+                    "Answer": "X"
+                  },
+                  {
+                    "Title": "Sum",
+                    "Header": "Tick (\u2713) the activities that you can do on the computer and cross the others.",
+                    "Option": "",
+                    "Answer": "\u2713"
+                  },
+                  {
+                    "Title": "Swimming",
+                    "Header": "Tick (\u2713) the activities that you can do on the computer and cross the others.",
+                    "Option": "",
+                    "Answer": "X"
+                  },
+                  {
+                    "Title": "Games",
+                    "Header": "Tick (\u2713) the activities that you can do on the computer and cross the others.",
+                    "Option": "",
+                    "Answer": "\u2713"
+                  },
+                  {
+                    "Title": "Jumping",
+                    "Header": "Tick (\u2713) the activities that you can do on the computer and cross the others.",
+                    "Option": "",
+                    "Answer": "X"
+                  },
+                  {
+                    "Title": "HSOLOC \u2013<br><img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch2_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Unscramble the words and identify the names of places where computers are used.",
+                    "Option": "",
+                    "Answer": "SCHOOL"
+                  },
+                  {
+                    "Title": "THSOLPAI \u2013<br><img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch2_que_a2.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Unscramble the words and identify the names of places where computers are used.",
+                    "Option": "",
+                    "Answer": "HOSPITAL"
+                  },
+                  {
+                    "Title": "PTAROIR \u2013<br><img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch2_que_a3.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Unscramble the words and identify the names of places where computers are used.",
+                    "Option": "",
+                    "Answer": "AIRPORT"
+                  },
+                  {
+                    "Title": "KBAN \u2013<br><img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch2_que_a4.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Unscramble the words and identify the names of places where computers are used.",
+                    "Option": "",
+                    "Answer": "BANK"
+                  },
+                  {
+                    "Title": "TLHEO \u2013<br><img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch2_que_a5.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Unscramble the words and identify the names of places where computers are used.",
+                    "Option": "",
+                    "Answer": "HOTEL"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Chapter_name": "Ch - 3. Keyboard",
+            "Questions_type": [
+              {
+                "type": "Tick the correct answers",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "Which of the following keys is the longest key on the keyboard?",
+                    "Header": "Tick (\u2713) the correct option.",
+                    "Option": "A) <img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch3_que_a1_opt1.png\" alt=\"Option A\" style=\"max-width:150px;\" /> | B) <img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch3_que_a1_opt2.png\" alt=\"Option B\" style=\"max-width:150px;\" /> | C) <img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch3_que_a1_opt3.png\" alt=\"Option C\" style=\"max-width:150px;\" /> | D) <img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch3_que_a1_opt4.png\" alt=\"Option D\" style=\"max-width:150px;\" />",
+                    "Answer": "<img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch3_que_a1_opt2.png\" alt=\"Answer Image\" style=\"max-width:150px;\" />"
+                  },
+                  {
+                    "Title": "Which of the following keys is used to erase the content from left side of cursor?",
+                    "Header": "Tick (\u2713) the correct option.",
+                    "Option": "A) <img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch3_que_a2_opt1.png\" alt=\"Option A\" style=\"max-width:150px;\" /> | B) <img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch3_que_a2_opt2.png\" alt=\"Option B\" style=\"max-width:150px;\" /> | C) <img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch3_que_a2_opt3.png\" alt=\"Option C\" style=\"max-width:150px;\" /> | D) <img src=\"./None of the above\" alt=\"Option D\" style=\"max-width:150px;\" />",
+                    "Answer": "<img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch3_que_a2_opt2.png\" alt=\"Answer Image\" style=\"max-width:150px;\" />"
+                  }
+                ]
+              },
+              {
+                "type": "Fill in the blanks",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "We can type characters into the computer by using_____.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "keyboard"
+                  },
+                  {
+                    "Title": "We can move cursor to the new line by using_____.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "enter"
+                  },
+                  {
+                    "Title": "The _____ is used for adding a blank space between the selected characters or words",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "spacebar key"
+                  },
+                  {
+                    "Title": "The _____ on the keyboard is used for erasing the selected characters from right side of the cursor to the left.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "backspace key"
+                  },
+                  {
+                    "Title": "This_____ is used for entering numbers into the computer.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "number key"
+                  },
+                  {
+                    "Title": "A \u2013 Z keys_____",
+                    "Header": "Name the following keys.",
+                    "Option": "",
+                    "Answer": "Alphabet keys"
+                  },
+                  {
+                    "Title": "0 \u2013 9 keys_____",
+                    "Header": "Name the following keys.",
+                    "Option": "",
+                    "Answer": "Number keys"
+                  },
+                  {
+                    "Title": "Left, Right, Up, Down arrows_____",
+                    "Header": "Name the following keys.",
+                    "Option": "",
+                    "Answer": "Arrow keys"
+                  },
+                  {
+                    "Title": "Enter key, Backspace key, Delete key, Shift key, Caps lock key_____",
+                    "Header": "Name the following keys.",
+                    "Option": "",
+                    "Answer": "Special keys"
+                  },
+                  {
+                    "Title": "C_____ps _____o_____k",
+                    "Header": "Write the missing letters in the space given.",
+                    "Option": "",
+                    "Answer": "a,l,c"
+                  },
+                  {
+                    "Title": "D_____l_____t_____",
+                    "Header": "Write the missing letters in the space given.",
+                    "Option": "",
+                    "Answer": "e,e,e"
+                  },
+                  {
+                    "Title": "Ba_____ks_____a_____e",
+                    "Header": "Write the missing letters in the space given.",
+                    "Option": "",
+                    "Answer": "c,p,c"
+                  },
+                  {
+                    "Title": "_____nt_____r",
+                    "Header": "Write the missing letters in the space given.",
+                    "Option": "",
+                    "Answer": "e,e"
+                  },
+                  {
+                    "Title": "S_____ac_____b_____r",
+                    "Header": "Write the missing letters in the space given.",
+                    "Option": "",
+                    "Answer": "p,e,a"
+                  },
+                  {
+                    "Title": "S_____i_____t",
+                    "Header": "Write the missing letters in the space given.",
+                    "Option": "",
+                    "Answer": "h,f"
+                  }
+                ]
+              },
+              {
+                "type": "True or False",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "The keyboard looks like a Typewriter.",
+                    "Header": "True/False",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "The keyboard is in square shape.",
+                    "Header": "True/False",
+                    "Option": "",
+                    "Answer": "F"
+                  },
+                  {
+                    "Title": "There are many small buttons on the keyboard which are called as Keys.",
+                    "Header": "True/False",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "Keyboard is used for typing any data into the computer.",
+                    "Header": "True/False",
+                    "Option": "",
+                    "Answer": "T"
+                  }
+                ]
+              },
+              {
+                "type": "Match the following",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch3_b1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Join the following keyboard keys pictures with their names.",
+                    "Option": "",
+                    "Answer": "Spacebar Key"
+                  },
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch3_b2.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Join the following keyboard keys pictures with their names.",
+                    "Option": "",
+                    "Answer": "Enter Key"
+                  },
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch3_b3.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Join the following keyboard keys pictures with their names.",
+                    "Option": "",
+                    "Answer": "Delete Key"
+                  },
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch3_b4.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Join the following keyboard keys pictures with their names.",
+                    "Option": "",
+                    "Answer": "Backspace Key"
+                  },
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch3_b5.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Join the following keyboard keys pictures with their names.",
+                    "Option": "",
+                    "Answer": "Arrow Keys"
+                  },
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_convent/new_convent_computer-1/ch3_b6.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Join the following keyboard keys pictures with their names.",
+                    "Option": "",
+                    "Answer": "Shift Key"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Chapter_name": "Ch - 4. Mouse",
+            "Questions_type": [
+              {
+                "type": "Fill in the blanks",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "Computer mouse has a long _____to connect with CPU.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "wire"
+                  },
+                  {
+                    "Title": "Pressing and then releasing a mouse button is called as _____.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "click"
+                  },
+                  {
+                    "Title": "We put the mouse at _____.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "mousepad"
+                  },
+                  {
+                    "Title": "_____is used to scroll page up and down.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "scroll wheel"
+                  },
+                  {
+                    "Title": "Mouse has _____buttons.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "two"
+                  }
+                ]
+              },
+              {
+                "type": "True or False",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "Mouse has single button.",
+                    "Header": "True /False",
+                    "Option": "",
+                    "Answer": "F"
+                  },
+                  {
+                    "Title": "Mouse cannot move.",
+                    "Header": "True /False",
+                    "Option": "",
+                    "Answer": "F"
+                  },
+                  {
+                    "Title": "An arrow pointer on screen is called mouse pointer.",
+                    "Header": "True /False",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "Right click is used to display a list of commands.",
+                    "Header": "True /False",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "The mouse is kept at flat smooth surface.",
+                    "Header": "True /False",
+                    "Option": "",
+                    "Answer": "T"
+                  }
+                ]
+              },
+              {
+                "type": "Very Short answer type questions",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "UBTONT",
+                    "Header": "Unscramble the words and identify the correct word.",
+                    "Option": "",
+                    "Answer": "BUTTON"
+                  },
+                  {
+                    "Title": "SOEMU",
+                    "Header": "Unscramble the words and identify the correct word.",
+                    "Option": "",
+                    "Answer": "MOUSE"
+                  },
+                  {
+                    "Title": "IKLCC",
+                    "Header": "Unscramble the words and identify the correct word.",
+                    "Option": "",
+                    "Answer": "CLICK"
+                  },
+                  {
+                    "Title": "RLSOCL",
+                    "Header": "Unscramble the words and identify the correct word.",
+                    "Option": "",
+                    "Answer": "SCROLL"
+                  },
+                  {
+                    "Title": "EUMSO PDA",
+                    "Header": "Unscramble the words and identify the correct word.",
+                    "Option": "",
+                    "Answer": "MOUSE PAD"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Chapter_name": "Ch - 5. Notepad",
+            "Questions_type": [
+              {
+                "type": "Tick the correct answers",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "What is Notepad?",
+                    "Header": "Tick (\u2713) the correct option:",
+                    "Option": "A) (a) Writer | B) (b) Text editor | C) (c) Monitor | D) (d) None of these",
+                    "Answer": "(b) Text editor"
+                  },
+                  {
+                    "Title": "Which one of the following options should be clicked to save the Notepad window?",
+                    "Header": "Tick (\u2713) the correct option:",
+                    "Option": "A) (a) Save | B) (b) File | C) (c) Edit | D) (d) None of these",
+                    "Answer": "(a) Save"
+                  },
+                  {
+                    "Title": "Which item is not in the Notepad?",
+                    "Header": "Tick (\u2713) the correct option:",
+                    "Option": "A) (a) File | B) (b) Insert | C) (c) Edit | D) (d) All of these",
+                    "Answer": "(b) Insert"
+                  },
+                  {
+                    "Title": "Which of the following needs to be clicked to change the size of the words in the Notepad window?",
+                    "Header": "Tick (\u2713) the correct option:",
+                    "Option": "A) (a) View | B) (b) Font | C) (c) Edit | D) (d) All of these",
+                    "Answer": "(b) Font"
+                  },
+                  {
+                    "Title": "The file extension of a Notepad is:",
+                    "Header": "Tick (\u2713) the correct option:",
+                    "Option": "A) (a) .xls | B) (b) .psd | C) (c) .txt | D) (d) All of these",
+                    "Answer": "(c) .txt"
+                  }
+                ]
+              },
+              {
+                "type": "Fill in the blanks",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "A small line in Notepad window is known as a _____ .",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "cursor"
+                  },
+                  {
+                    "Title": "We write on Notepad through the _____ .",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "keyboard"
+                  },
+                  {
+                    "Title": "Notepad is a text _____ program.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "editing"
+                  },
+                  {
+                    "Title": "The cursor helps to go forward and back one _____ .",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "character"
+                  },
+                  {
+                    "Title": "The file is saved with a _____ extension.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": ".txt"
+                  }
+                ]
+              },
+              {
+                "type": "True or False",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "Notepad is not a software.",
+                    "Header": "True/False",
+                    "Option": "",
+                    "Answer": "F"
+                  },
+                  {
+                    "Title": "In Notepad, you cannot change the font, style and size of the text.",
+                    "Header": "True/False",
+                    "Option": "",
+                    "Answer": "F"
+                  },
+                  {
+                    "Title": "In Notepad window, menu options are File, Edit, Format, View, and Help.",
+                    "Header": "True/False",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "Notepad is a text-editing program.",
+                    "Header": "True/False",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "doc is the file extension of a Notepad document.",
+                    "Header": "True/False",
+                    "Option": "",
+                    "Answer": "F"
+                  }
+                ]
+              },
+              {
+                "type": "Miscellaneous",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "Window Accessories ,All apps ,Start Button. Notepad",
+                    "Header": "Arrange the steps in the correct order.",
+                    "Option": "",
+                    "Answer": "1. Click on Start Button 2. Click on All apps3. Click on Window Accessories4. Click on Notepad."
+                  }
+                ]
+              },
+              {
+                "type": "Long Question",
+                "subject_name": "Computer",
+                "Questions": [
+                  {
+                    "Title": "What is Notepad?",
+                    "Header": "Answer the following questions:",
+                    "Option": "",
+                    "Answer": "Note pad is a software that is used for typing text on the computer."
+                  },
+                  {
+                    "Title": "From where the text starts to appear while typing?",
+                    "Header": "Answer the following questions:",
+                    "Option": "",
+                    "Answer": "From cursor the text starts to appear while typing."
+                  },
+                  {
+                    "Title": "Can you write your name in Notepad?",
+                    "Header": "Answer the following questions:",
+                    "Option": "",
+                    "Answer": "Yes, we can write our name in Notepad."
+                  },
+                  {
+                    "Title": "Can you draw a picture in Notepad?",
+                    "Header": "Answer the following questions:",
+                    "Option": "",
+                    "Answer": "No, we can not draw a picture in Notepad."
+                  },
+                  {
+                    "Title": "How will you save a document in Notepad?",
+                    "Header": "Answer the following questions:",
+                    "Option": "",
+                    "Answer": "After typing, save the file by clicking the file tab and then click on the save option to save the document."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

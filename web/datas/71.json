@@ -1,0 +1,2288 @@
+{
+    "PR_BOOK_ID": 71,
+    "PR_CATEGORY": "Excellent Series",
+    "PR_CLASS": "3rd",
+    "PR_SUBJECT": "English",
+    "PR_NAME": "English Reader",
+    "PR_ICON": "./media/digigyan/book_image/English_Reader_3.jpg",
+    "PR_TG_DATA": [
+        {
+            "TG_QUESTIONS": {
+                "Chapter_list": [
+                    {
+                        "Chapter_name": "Ch.1 Carly The Canary",
+                        "Questions_type": [
+                            {
+                                "type": "Fill In The Blank",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "Carly had a _____ cage with green painted all around the bottom. (black/white)",
+                                        "Header": "Fill in the blanks with correct words:",
+                                        "Option": "",
+                                        "Answer": "black"
+                                    },
+                                    {
+                                        "Title": "Carly started singing around _____ in the morning.(6 : 00/6 : 30)",
+                                        "Header": "Fill in the blanks with correct words:",
+                                        "Option": "",
+                                        "Answer": "06:00:00"
+                                    },
+                                    {
+                                        "Title": "The sound of Carly was coming from the _____.(kitchen/garage)",
+                                        "Header": "Fill in the blanks with correct words:",
+                                        "Option": "",
+                                        "Answer": "garage"
+                                    },
+                                    {
+                                        "Title": "Jill's mom was able to get Carly to sit on her _____ and bring her back into the house. (finger/back)",
+                                        "Header": "Fill in the blanks with correct words:",
+                                        "Option": "",
+                                        "Answer": "finger"
+                                    },
+                                    {
+                                        "Title": "There’s a n _____ with a p_____ in a c_____ .",
+                                        "Header": "Use some of the words given above to complete this sentence. Say the sentence aloud.",
+                                        "Option": "",
+                                        "Answer": "There’s a nurse with a purse in a church."
+                                    },
+                                    {
+                                        "Title": "The radio is _____ the shelf.",
+                                        "Header": "Complete the sentences with the right preposition.",
+                                        "Option": "",
+                                        "Answer": "on"
+                                    },
+                                    {
+                                        "Title": "| The ball is _____ the desk and the bed.",
+                                        "Header": "Complete the sentences with the right preposition.",
+                                        "Option": "",
+                                        "Answer": "under"
+                                    },
+                                    {
+                                        "Title": "| The shoes are _____ the desk.",
+                                        "Header": "Complete the sentences with the right preposition.",
+                                        "Option": "",
+                                        "Answer": "under"
+                                    },
+                                    {
+                                        "Title": "| The plant is _____ the pot.",
+                                        "Header": "Complete the sentences with the right preposition.",
+                                        "Option": "",
+                                        "Answer": "in"
+                                    },
+                                    {
+                                        "Title": "| The rug is _____ the bed.",
+                                        "Header": "Complete the sentences with the right preposition.",
+                                        "Option": "",
+                                        "Answer": "under"
+                                    },
+                                    {
+                                        "Title": "| The lamp is _____ the desk.",
+                                        "Header": "Complete the sentences with the right preposition.",
+                                        "Option": "",
+                                        "Answer": "on"
+                                    },
+                                    {
+                                        "Title": "| The book is _____ the pencil and the lamp.",
+                                        "Header": "Complete the sentences with the right preposition.",
+                                        "Option": "",
+                                        "Answer": "between"
+                                    },
+                                    {
+                                        "Title": "| The lamp is _____ the book.",
+                                        "Header": "Complete the sentences with the right preposition.",
+                                        "Option": "",
+                                        "Answer": "beside"
+                                    },
+                                    {
+                                        "Title": "| The pencil is _____ the book.",
+                                        "Header": "Complete the sentences with the right preposition.",
+                                        "Option": "",
+                                        "Answer": "on"
+                                    },
+                                    {
+                                        "Title": "| The picture is _____ the wall.",
+                                        "Header": "Complete the sentences with the right preposition.",
+                                        "Option": "",
+                                        "Answer": "on"
+                                    },
+                                    {
+                                        "Title": "| The paintbrush is _____ the palette.",
+                                        "Header": "Complete the sentences with the right preposition.",
+                                        "Option": "",
+                                        "Answer": "in"
+                                    },
+                                    {
+                                        "Title": "| The palette is _____ the ball.",
+                                        "Header": "Complete the sentences with the right preposition.",
+                                        "Option": "",
+                                        "Answer": "beside"
+                                    },
+                                    {
+                                        "Title": "| The teddy bear is _____ the bed.",
+                                        "Header": "Complete the sentences with the right preposition.",
+                                        "Option": "",
+                                        "Answer": "on"
+                                    },
+                                    {
+                                        "Title": "| The books are _____ the shelves.",
+                                        "Header": "Complete the sentences with the right preposition.",
+                                        "Option": "",
+                                        "Answer": "on"
+                                    },
+                                    {
+                                        "Title": "| The pencil, the book and the lamp are _____ the desk.",
+                                        "Header": "Complete the sentences with the right preposition.",
+                                        "Option": "",
+                                        "Answer": "on"
+                                    },
+                                    {
+                                        "Title": "| The desk is _____ the bedroom.",
+                                        "Header": "Complete the sentences with the right preposition.",
+                                        "Option": "",
+                                        "Answer": "in"
+                                    },
+                                    {
+                                        "Title": "| The shelves are _____ the wall.",
+                                        "Header": "Complete the sentences with the right preposition.",
+                                        "Option": "",
+                                        "Answer": "on"
+                                    },
+                                    {
+                                        "Title": "| The doll is _____ the rug.",
+                                        "Header": "Complete the sentences with the right preposition.",
+                                        "Option": "",
+                                        "Answer": "on"
+                                    },
+                                    {
+                                        "Title": "| The rug is _____ the doll and the palette.",
+                                        "Header": "Complete the sentences with the right preposition.",
+                                        "Option": "",
+                                        "Answer": "below"
+                                    },
+                                    {
+                                        "Title": "| The window is _____ the picture.",
+                                        "Header": "Complete the sentences with the right preposition.",
+                                        "Option": "",
+                                        "Answer": "beside"
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "True and False",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "Carly was the name of a dog.",
+                                        "Header": "Write True (T) or False (F) in the given space for the following sentences:",
+                                        "Option": "",
+                                        "Answer": "F"
+                                    },
+                                    {
+                                        "Title": "Carly usually sang around six in the morning.",
+                                        "Header": "Write True (T) or False (F) in the given space for the following sentences:",
+                                        "Option": "",
+                                        "Answer": "T"
+                                    },
+                                    {
+                                        "Title": "Jill got Carly back in the house by making him sit on her finger.",
+                                        "Header": "Write True (T) or False (F) in the given space for the following sentences:",
+                                        "Option": "",
+                                        "Answer": "F"
+                                    },
+                                    {
+                                        "Title": "Carly was caged in a pink cage.",
+                                        "Header": "Write True (T) or False (F) in the given space for the following sentences:",
+                                        "Option": "",
+                                        "Answer": "F"
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Short Answer Type Questions",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "Who was Carly?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "Carly was a beautiful canary."
+                                    },
+                                    {
+                                        "Title": "Why did Jill get late for school?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "Jill got late to school because that day her pet bird Carly did not start singing at about 6:00 in the morning so she could not know that it was time to get ready for school."
+                                    },
+                                    {
+                                        "Title": "What did Carly do around six in the morning?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "Carly usually started singing at around 6:00 in the morning."
+                                    },
+                                    {
+                                        "Title": "Who found the cage door unlocked?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "Jill’s mom saw that the cage door was unlocked."
+                                    },
+                                    {
+                                        "Title": "Why was Jill unhappy?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "Jill was unhappy because she could not find her pet canary Carly anywhere."
+                                    },
+                                    {
+                                        "Title": "Where was Carly found?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "Carly was found in the garage."
+                                    },
+                                    {
+                                        "Title": "Who brought Carly back to the house and how ?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "Jill’s mom brought Carly back into the house from the garage by making Carly sit on her finger."
+                                    },
+                                    {
+                                        "Title": "What sound did Carly make ?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "Carly made a tweeting sound."
+                                    },
+                                    {
+                                        "Title": "What did you learn from the comprehension ?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "From the comprehension, we learn that we should be vigilant while closing the doors of cages."
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "Chapter_name": "Ch.2 Danny The Deer",
+                        "Questions_type": [
+                            {
+                                "type": "Short Answer Type Questions",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "What did you learn about the ‘Danny, the Deer ?’",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "Danny the dear had brown fur, white tail and antlers on his head which were big and pointy. Sometimes, he used these antlers to hit other deer’s antlers to show that he was strong."
+                                    },
+                                    {
+                                        "Title": "What did Danny like to eat ?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "Danny liked to eat a lot of plants. His favourite was corn. He also liked the apples from the orchard."
+                                    },
+                                    {
+                                        "Title": "Where did he hide himself ?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "Danny liked places with shade and places to hide."
+                                    },
+                                    {
+                                        "Title": "From whom was he scared and had to be careful about ?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "Danny was scared of wolves and hunters and he had to be careful about cougars and cars."
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Match the Following",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "<img src=\"https://apis.workobservers.com/media/rstp/question-img/Digigyan/ExcellentSeries/English/3rd-71/eng_ch2_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                                        "Header": "Match the animal skin with the names of the animals:",
+                                        "Option": "",
+                                        "Answer": "a, | c, | b"
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Fill In The Blank",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "Name two natural things :_____ _____",
+                                        "Header": "God made many things",
+                                        "Option": "",
+                                        "Answer": "Name two Natural things- Trees, Coal"
+                                    },
+                                    {
+                                        "Title": "Name two artificial things :_____ _____",
+                                        "Header": "God made many things",
+                                        "Option": "",
+                                        "Answer": "Name two Artificial things- Car, Computer"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "Chapter_name": "Ch.3 The Spotted Cow",
+                        "Questions_type": [
+                            {
+                                "type": "True and False",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "The cow was plain white with two curly horns.",
+                                        "Header": "Tick 'T' for correct sentence and cross 'F' for the wrong one.",
+                                        "Option": "",
+                                        "Answer": "✓"
+                                    },
+                                    {
+                                        "Title": "All the cows were spotted in the eld.",
+                                        "Header": "Tick 'T' for correct sentence and cross 'F' for the wrong one.",
+                                        "Option": "",
+                                        "Answer": "✕"
+                                    },
+                                    {
+                                        "Title": "The cow met a y who was mixing colours.",
+                                        "Header": "Tick 'T' for correct sentence and cross 'F' for the wrong one.",
+                                        "Option": "",
+                                        "Answer": "✕"
+                                    },
+                                    {
+                                        "Title": "Pixie was the name of the fairy.",
+                                        "Header": "Tick 'T' for correct sentence and cross 'F' for the wrong one.",
+                                        "Option": "",
+                                        "Answer": "✕"
+                                    },
+                                    {
+                                        "Title": "Pixie painted the cow with black.",
+                                        "Header": "Tick 'T' for correct sentence and cross 'F' for the wrong one.",
+                                        "Option": "",
+                                        "Answer": "✓"
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Fill In The Blank",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "The cow was plain white with _____ curly horns. (three/two)",
+                                        "Header": "Fill in the blank with the right choice of words from the options.",
+                                        "Option": "",
+                                        "Answer": "two"
+                                    },
+                                    {
+                                        "Title": "There were _____ spotted cows in the eld. (four/no)",
+                                        "Header": "Fill in the blank with the right choice of words from the options.",
+                                        "Option": "",
+                                        "Answer": "no"
+                                    },
+                                    {
+                                        "Title": "I am the _____ that paints the spots on the ladybirds. (pixie/gardener)",
+                                        "Header": "Fill in the blank with the right choice of words from the options.",
+                                        "Option": "",
+                                        "Answer": "Pixie"
+                                    },
+                                    {
+                                        "Title": "Pixie painted _____ black spots on each red back of the ladybirds. (six/seven)",
+                                        "Header": "Fill in the blank with the right choice of words from the options.",
+                                        "Option": "",
+                                        "Answer": "seven"
+                                    },
+                                    {
+                                        "Title": "It began to _____ . (rain/snow)",
+                                        "Header": "Fill in the blank with the right choice of words from the options.",
+                                        "Option": "",
+                                        "Answer": "rain"
+                                    },
+                                    {
+                                        "Title": "She is a very beautiful _____ .",
+                                        "Header": "Use some of the words given above to complete the sentences.",
+                                        "Option": "",
+                                        "Answer": "girl"
+                                    },
+                                    {
+                                        "Title": "Water is best for quenching your _____ .",
+                                        "Header": "Use some of the words given above to complete the sentences.",
+                                        "Option": "",
+                                        "Answer": "thirst"
+                                    },
+                                    {
+                                        "Title": "It's Zak's _____ next week.",
+                                        "Header": "Use some of the words given above to complete the sentences.",
+                                        "Option": "",
+                                        "Answer": "birthday"
+                                    },
+                                    {
+                                        "Title": "I felt the water _____ around my legs.",
+                                        "Header": "Use some of the words given above to complete the sentences.",
+                                        "Option": "",
+                                        "Answer": "swirl"
+                                    },
+                                    {
+                                        "Title": "A pack of _____ .<br><img src=\"https://apis.workobservers.com/media/rstp/question-img/Digigyan/ExcellentSeries/English/3rd-71/eng_ch4_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                                        "Header": "Look at the pictures and complete the collective nouns.",
+                                        "Option": "",
+                                        "Answer": "wolves"
+                                    },
+                                    {
+                                        "Title": "A pile of _____ .<br><img src=\"https://apis.workobservers.com/media/rstp/question-img/Digigyan/ExcellentSeries/English/3rd-71/eng_ch4_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                                        "Header": "Look at the pictures and complete the collective nouns.",
+                                        "Option": "",
+                                        "Answer": "pile"
+                                    },
+                                    {
+                                        "Title": "A pride of _____ .<br><img src=\"https://apis.workobservers.com/media/rstp/question-img/Digigyan/ExcellentSeries/English/3rd-71/eng_ch4_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                                        "Header": "Look at the pictures and complete the collective nouns.",
+                                        "Option": "",
+                                        "Answer": "lion"
+                                    },
+                                    {
+                                        "Title": "A bouquet of _____ .<br><img src=\"https://apis.workobservers.com/media/rstp/question-img/Digigyan/ExcellentSeries/English/3rd-71/eng_ch4_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                                        "Header": "Look at the pictures and complete the collective nouns.",
+                                        "Option": "",
+                                        "Answer": "flowers"
+                                    },
+                                    {
+                                        "Title": "A swarm of _____ .<br><img src=\"https://apis.workobservers.com/media/rstp/question-img/Digigyan/ExcellentSeries/English/3rd-71/eng_ch4_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                                        "Header": "Look at the pictures and complete the collective nouns.",
+                                        "Option": "",
+                                        "Answer": "bees"
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Short Answer Type Questions",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "What did the cow decide to have on her back?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "The cow decided to have some nice black spots over her back."
+                                    },
+                                    {
+                                        "Title": "Whom did she nd in the hedge?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "In the hedge, she came across a small Pixie mixing black paint in a pot."
+                                    },
+                                    {
+                                        "Title": "How was Pixie helpful to the cow?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "Pixie was helpful as he painted black spots on the back of the cow as per her wish."
+                                    },
+                                    {
+                                        "Title": "What did they both agree on in exchange for the paint?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "Pixie said that he would paint the cow if she provided him a nice drink of milk. The cow agreed to this and said that if Pixie could find a tin mug, he could milk some of her creamy milk into it."
+                                    },
+                                    {
+                                        "Title": "How many ladybirds did Pixie paint and with which colour?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "Pixie painted about twenty ladybirds in black colour."
+                                    },
+                                    {
+                                        "Title": "How did the Pixie paint the cow? Explain.",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "Pixie painted a black spot here and a little one there. Two by her tail and three down her back. Four in a ring on her nose and a whole crowd of spots down her sides. In this way, he painted the cow."
+                                    },
+                                    {
+                                        "Title": "What happened when the cow went back to the eld after getting painted?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "When the cow went back to the field after getting painted, the other cows could not identify it due to the spots and they asked her to get out of the field."
+                                    },
+                                    {
+                                        "Title": "What did the little boy do to the cow?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "When the little boy who looked after the cows came, he could not identify her. So he opened the gate of the fields and pushed the spotted cow out, calling her an ugly, spotted creature."
+                                    },
+                                    {
+                                        "Title": "What happened to the cow's black spots after the rains?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "Due to the rainfall, the cow became wet from horn to tail and all the black spots from her skin were gone. When she returned to the field, the little boy recognized her and took her inside. The cows also identified and surrounded her."
+                                    },
+                                    {
+                                        "Title": "What did you learn from the lesson?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "From the lesson, we learn that we should be what we are."
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Match the Following",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "A bolt of",
+                                        "Header": "Match the animal skin with the names of the animals:",
+                                        "Option": "",
+                                        "Answer": "lightning"
+                                    },
+                                    {
+                                        "Title": "A bouquet of",
+                                        "Header": "Match the animal skin with the names of the animals:",
+                                        "Option": "",
+                                        "Answer": "flowers"
+                                    },
+                                    {
+                                        "Title": "A bowl of",
+                                        "Header": "Match the animal skin with the names of the animals:",
+                                        "Option": "",
+                                        "Answer": "rice"
+                                    },
+                                    {
+                                        "Title": "A collection of",
+                                        "Header": "Match the animal skin with the names of the animals:",
+                                        "Option": "",
+                                        "Answer": "coins"
+                                    },
+                                    {
+                                        "Title": "A slice of",
+                                        "Header": "Match the animal skin with the names of the animals:",
+                                        "Option": "",
+                                        "Answer": "pizza"
+                                    },
+                                    {
+                                        "Title": "A bale of",
+                                        "Header": "Match the animal skin with the names of the animals:",
+                                        "Option": "",
+                                        "Answer": "hay"
+                                    },
+                                    {
+                                        "Title": "A chest of",
+                                        "Header": "Match the animal skin with the names of the animals:",
+                                        "Option": "",
+                                        "Answer": "drawers"
+                                    },
+                                    {
+                                        "Title": "A cloud of",
+                                        "Header": "Match the animal skin with the names of the animals:",
+                                        "Option": "",
+                                        "Answer": "dust"
+                                    },
+                                    {
+                                        "Title": "A stack of",
+                                        "Header": "Match the animal skin with the names of the animals:",
+                                        "Option": "",
+                                        "Answer": "papers"
+                                    },
+                                    {
+                                        "Title": "A flight of",
+                                        "Header": "Match the animal skin with the names of the animals:",
+                                        "Option": "",
+                                        "Answer": "stairs"
+                                    },
+                                    {
+                                        "Title": "A tube of",
+                                        "Header": "Match the animal skin with the names of the animals:",
+                                        "Option": "",
+                                        "Answer": "toothpaste"
+                                    },
+                                    {
+                                        "Title": "A loaf of",
+                                        "Header": "Match the animal skin with the names of the animals:",
+                                        "Option": "",
+                                        "Answer": "bread"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "Chapter_name": "Ch-4. The Sea",
+                        "Questions_type": [
+                            {
+                                "type": "Short Answer Type Questions",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "Who is the poet of the poem, ‘e Sea’?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "James Reeves is the poet of the poem ‘The Sea’."
+                                    },
+                                    {
+                                        "Title": "What do you learn about the qualities of the sea from the rst paragraph?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "In the 1st stanza, the sea is compared by a metaphor to a hungry dog. This shows that in the cold winter days, the sea is very rough. By the repetition of ‘bones, bones, bones, bones’, the poet shows us that he is hungry."
+                                    },
+                                    {
+                                        "Title": "How did the poet describe the sea at night?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "During the night time, the weather is harsh and the sea is uneven. The waves are moving violently."
+                                    },
+                                    {
+                                        "Title": "How does the sea lie on the shore during the month of May or June ?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "During the month of May or June, the sea is calm on the shore. Its movement is very moderate and serene."
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Fill In The Blank",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "Mercury - _____",
+                                        "Header": "Let’s roll our memory and revise about proper and common nouns. Complete the table by using common or proper nouns. One has been done for you",
+                                        "Option": "",
+                                        "Answer": "planet"
+                                    },
+                                    {
+                                        "Title": "Kaveri - _____",
+                                        "Header": "Let’s roll our memory and revise about proper and common nouns. Complete the table by using common or proper nouns. One has been done for you",
+                                        "Option": "",
+                                        "Answer": "river"
+                                    },
+                                    {
+                                        "Title": "Karnataka - _____",
+                                        "Header": "Let’s roll our memory and revise about proper and common nouns. Complete the table by using common or proper nouns. One has been done for you",
+                                        "Option": "",
+                                        "Answer": "state"
+                                    },
+                                    {
+                                        "Title": "Veer - _____",
+                                        "Header": "Let’s roll our memory and revise about proper and common nouns. Complete the table by using common or proper nouns. One has been done for you",
+                                        "Option": "",
+                                        "Answer": "boy"
+                                    },
+                                    {
+                                        "Title": "March - _____",
+                                        "Header": "Let’s roll our memory and revise about proper and common nouns. Complete the table by using common or proper nouns. One has been done for you",
+                                        "Option": "",
+                                        "Answer": "month"
+                                    },
+                                    {
+                                        "Title": "Himalayas - _____",
+                                        "Header": "Let’s roll our memory and revise about proper and common nouns. Complete the table by using common or proper nouns. One has been done for you",
+                                        "Option": "",
+                                        "Answer": "mountains"
+                                    },
+                                    {
+                                        "Title": "Wednesday - _____",
+                                        "Header": "Let’s roll our memory and revise about proper and common nouns. Complete the table by using common or proper nouns. One has been done for you",
+                                        "Option": "",
+                                        "Answer": "day"
+                                    },
+                                    {
+                                        "Title": "USA - _____",
+                                        "Header": "Let’s roll our memory and revise about proper and common nouns. Complete the table by using common or proper nouns. One has been done for you",
+                                        "Option": "",
+                                        "Answer": "country"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "Chapter_name": "Ch-5. Jilly, The Giraffe",
+                        "Questions_type": [
+                            {
+                                "type": "True and False",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "Jilly, the giraffe lived at the Morgan Zoo.",
+                                        "Header": "Mark these statements as ‘T’ for true and ‘F’ for false.",
+                                        "Option": "",
+                                        "Answer": "T"
+                                    },
+                                    {
+                                        "Title": "She was happy to be the tallest among all her friends.",
+                                        "Header": "Mark these statements as ‘T’ for true and ‘F’ for false.",
+                                        "Option": "",
+                                        "Answer": "F"
+                                    },
+                                    {
+                                        "Title": "She never wanted to be short like her other friends.",
+                                        "Header": "Mark these statements as ‘T’ for true and ‘F’ for false.",
+                                        "Option": "",
+                                        "Answer": "F"
+                                    },
+                                    {
+                                        "Title": "Granite was Jilly's friend.",
+                                        "Header": "Mark these statements as ‘T’ for true and ‘F’ for false.",
+                                        "Option": "",
+                                        "Answer": "T"
+                                    },
+                                    {
+                                        "Title": "Jilly was very happy to help her other giraffe friends to get their food from the tall trees.",
+                                        "Header": "Mark these statements as ‘T’ for true and ‘F’ for false.",
+                                        "Option": "",
+                                        "Answer": "T"
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Short Answer Type Questions",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "Who was Jilly? Where did she live?",
+                                        "Header": "Answer the following questions.",
+                                        "Option": "",
+                                        "Answer": "Jilly was a giraffe who lived at the Morgan zoo."
+                                    },
+                                    {
+                                        "Title": "Why did Jilly feel uncomfortable with all her other giraffe friends?",
+                                        "Header": "Answer the following questions.",
+                                        "Option": "",
+                                        "Answer": "Jilly felt uncomfortable with her all other giraffe friends because she was extremely taller than all the other giraffes."
+                                    },
+                                    {
+                                        "Title": "What did Jilly do while roaming in the hot sunny days?",
+                                        "Header": "Answer the following questions.",
+                                        "Option": "",
+                                        "Answer": "When Jilly roamed around in hot sunny days, she had to duck all the time to get past some of the trees while the other giraffes just walked along without any problem. She got tired of bending down to get past those trees."
+                                    },
+                                    {
+                                        "Title": "Who was Granite? What did the other giraffes say to themselves?",
+                                        "Header": "Answer the following questions.",
+                                        "Option": "",
+                                        "Answer": "Granite was a giraffe and one of Jilly’s friends. Other giraffes wished that they could be taller to reach some of the leaves on the trees."
+                                    },
+                                    {
+                                        "Title": "What did Jilly do after helping her friends and what did she realize after helping her friends?",
+                                        "Header": "Answer the following questions.",
+                                        "Option": "",
+                                        "Answer": "After helping her friends, Jilly stared back to the other side of the zoo to rest. She felt proud and happy to help her friends fetch leaves from the trees and realized that it was amazing that she wanted to be shorter just like her other giraffe friends while the other giraffes wished to be taller just like her."
+                                    },
+                                    {
+                                        "Title": "What did you learn from the lesson?",
+                                        "Header": "Answer the following questions.",
+                                        "Option": "",
+                                        "Answer": "From the lesson, we learn that we should be happy with what we are and do our best every day"
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Underline The Following",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "bat  dawn    stress",
+                                        "Header": "Read each set of words given below. Underline the word that has the long sound like the words given above.",
+                                        "Option": "",
+                                        "Answer": "Dawn"
+                                    },
+                                    {
+                                        "Title": "goal    hawk     gate",
+                                        "Header": "Read each set of words given below. Underline the word that has the long sound like the words given above.",
+                                        "Option": "",
+                                        "Answer": "Hawk"
+                                    },
+                                    {
+                                        "Title": "thaw   bug    saw",
+                                        "Header": "Read each set of words given below. Underline the word that has the long sound like the words given above.",
+                                        "Option": "",
+                                        "Answer": "Thaw"
+                                    },
+                                    {
+                                        "Title": "draw    sow    foul",
+                                        "Header": "Read each set of words given below. Underline the word that has the long sound like the words given above.",
+                                        "Option": "",
+                                        "Answer": "Draw"
+                                    },
+                                    {
+                                        "Title": "fail   how   steam",
+                                        "Header": "Read each set of words given below. Underline the word that has the long sound like the words given above.",
+                                        "Option": "",
+                                        "Answer": "How"
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Fill In The Blank",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "What do you _____ do when you are in English class?",
+                                        "Header": "Fill in the blanks with the correct choice of Adverb of Frequency given in the box",
+                                        "Option": "",
+                                        "Answer": "always"
+                                    },
+                                    {
+                                        "Title": "What do you _____ dream about?",
+                                        "Header": "Fill in the blanks with the correct choice of Adverb of Frequency given in the box",
+                                        "Option": "",
+                                        "Answer": "sometimes"
+                                    },
+                                    {
+                                        "Title": "Do you _____ check your emails?",
+                                        "Header": "Fill in the blanks with the correct choice of Adverb of Frequency given in the box",
+                                        "Option": "",
+                                        "Answer": "seldom"
+                                    },
+                                    {
+                                        "Title": "What time do you _____ go to bed at night?",
+                                        "Header": "Fill in the blanks with the correct choice of Adverb of Frequency given in the box",
+                                        "Option": "",
+                                        "Answer": "usually"
+                                    },
+                                    {
+                                        "Title": "What kind of food do you _____ eat? Why?",
+                                        "Header": "Fill in the blanks with the correct choice of Adverb of Frequency given in the box",
+                                        "Option": "",
+                                        "Answer": "rarely"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "Chapter_name": "Ch-6. Going to the Fair",
+                        "Questions_type": [
+                            {
+                                "type": "Fill In The Blank",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "Avery wished _____",
+                                        "Header": "Complete the following sentences:The dreams that they had on the night before the fair tell us that at the fair:",
+                                        "Option": "",
+                                        "Answer": "that the Ferris wheel had stopped and that he was in the top car."
+                                    },
+                                    {
+                                        "Title": "Fern liked _____",
+                                        "Header": "Complete the following sentences:The dreams that they had on the night before the fair tell us that at the fair:",
+                                        "Option": "",
+                                        "Answer": "that she was on the swings."
+                                    },
+                                    {
+                                        "Title": "Today/ it sunny/will be _____",
+                                        "Header": "Rearrange the words given below to form sentences. Begin with a capital letter and put a full stop(.) or a question mark (?) at the end of each sentence.",
+                                        "Option": "",
+                                        "Answer": "Will it be sunny today?"
+                                    },
+                                    {
+                                        "Title": "Will it be sunny today? _____",
+                                        "Header": "Rearrange the words given below to form sentences. Begin with a capital letter and put a full stop(.) or a question mark (?) at the end of each sentence.",
+                                        "Option": "",
+                                        "Answer": "Is he going to the bus station?"
+                                    },
+                                    {
+                                        "Title": "bus/station/is he/going/to the _____",
+                                        "Header": "Rearrange the words given below to form sentences. Begin with a capital letter and put a full stop(.) or a question mark (?) at the end of each sentence.",
+                                        "Option": "",
+                                        "Answer": "There is only one person in that car."
+                                    },
+                                    {
+                                        "Title": "there/car/person/one/is/only/in that to/may I/go/play/out _____",
+                                        "Header": "Rearrange the words given below to form sentences. Begin with a capital letter and put a full stop(.) or a question mark (?) at the end of each sentence.",
+                                        "Option": "",
+                                        "Answer": "May I go out to play?"
+                                    },
+                                    {
+                                        "Title": "stopped/it has/raining _____",
+                                        "Header": "Rearrange the words given below to form sentences. Begin with a capital letter and put a full stop(.) or a question mark (?) at the end of each sentence.",
+                                        "Option": "",
+                                        "Answer": "It has stopped raining."
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Short Answer Type Questions",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "What did Fern and Avery hear and see as soon as they got to the fair?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "As soon as they got to the fair, Fern and Avery could hear the music and see Ferris wheel turning in the sky. They could smell the dust and they could smell the burgers frying."
+                                    },
+                                    {
+                                        "Title": "What do Avery's requests tell us about him? Do you think he is younger or older than Fern?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "Avery’s requests tell that he is a curious child like all other children. I think that Avery is older than Fern."
+                                    },
+                                    {
+                                        "Title": "Find the word that means: took a deep breath that could be heard.",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "sighed."
+                                    },
+                                    {
+                                        "Title": "What were the sounds that Fern and Avery heard when they reached the fair?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "When they reached the fair, Avery and Fern could hear the music and flocks of sheep bleating in their pens."
+                                    },
+                                    {
+                                        "Title": "How did the parents feel about the children going off on their own? How did the children feel about going off on their own?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "When the children went off on their own, their parents thought it to be all right because one day they had to grow up and the fair was a good place to start practicing for it, while the children felt excited to go off on their own. They were happy and playful."
+                                    },
+                                    {
+                                        "Title": "Who were the children that Mrs. Arable was speaking to?",
+                                        "Header": "\"You children be quiet till we get the animals unloaded,\" said Mrs. Arable.",
+                                        "Option": "",
+                                        "Answer": "Mrs Arable was speaking to her children Avery and Fern."
+                                    },
+                                    {
+                                        "Title": "Where were the Arables? Why were they there?",
+                                        "Header": "\"You children be quiet till we get the animals unloaded,\" said Mrs. Arable.",
+                                        "Option": "",
+                                        "Answer": "The Arables was a family of Mrs and Mr Arable and their children Avery and Fern. They lived on a farm and raised animals. They were there to visit a fair which was held once in a year."
+                                    },
+                                    {
+                                        "Title": "Why did Mrs. Arable ask the children to be quiet?",
+                                        "Header": "\"You children be quiet till we get the animals unloaded,\" said Mrs. Arable.",
+                                        "Option": "",
+                                        "Answer": "Mrs Arable asked the children to be quite because they were demanding things and goodies from the fair while she wanted to get the animals unloaded first.]]></ans>"
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Very short type",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "Yummy! is pudding is tasty.",
+                                        "Header": "Read the sentences.Write (S) for statements,(Q) for questions,(O) or order,(R) for request and (E) for exclamation.",
+                                        "Option": "",
+                                        "Answer": "E"
+                                    },
+                                    {
+                                        "Title": "A rainbow has seven colours.",
+                                        "Header": "Read the sentences.Write (S) for statements,(Q) for questions,(O) or order,(R) for request and (E) for exclamation.",
+                                        "Option": "",
+                                        "Answer": "S"
+                                    },
+                                    {
+                                        "Title": "What did you have for dinner?",
+                                        "Header": "Read the sentences.Write (S) for statements,(Q) for questions,(O) or order,(R) for request and (E) for exclamation.",
+                                        "Option": "",
+                                        "Answer": "Q"
+                                    },
+                                    {
+                                        "Title": "What amazing children they are",
+                                        "Header": "Read the sentences.Write (S) for statements,(Q) for questions,(O) or order,(R) for request and (E) for exclamation.",
+                                        "Option": "",
+                                        "Answer": "E"
+                                    },
+                                    {
+                                        "Title": "I like to play with my dog.",
+                                        "Header": "Read the sentences.Write (S) for statements,(Q) for questions,(O) or order,(R) for request and (E) for exclamation.",
+                                        "Option": "",
+                                        "Answer": "S"
+                                    },
+                                    {
+                                        "Title": "Please, come to my house.",
+                                        "Header": "Read the sentences.Write (S) for statements,(Q) for questions,(O) or order,(R) for request and (E) for exclamation.",
+                                        "Option": "",
+                                        "Answer": "R"
+                                    },
+                                    {
+                                        "Title": "Sit down, please.",
+                                        "Header": "Read the sentences.Write (S) for statements,(Q) for questions,(O) or order,(R) for request and (E) for exclamation.",
+                                        "Option": "",
+                                        "Answer": "R"
+                                    },
+                                    {
+                                        "Title": "Drink the milk quickly.",
+                                        "Header": "Read the sentences.Write (S) for statements,(Q) for questions,(O) or order,(R) for request and (E) for exclamation.",
+                                        "Option": "",
+                                        "Answer": "O"
+                                    },
+                                    {
+                                        "Title": "Do you like the slide?",
+                                        "Header": "Read the sentences.Write (S) for statements,(Q) for questions,(O) or order,(R) for request and (E) for exclamation.",
+                                        "Option": "",
+                                        "Answer": "Q"
+                                    },
+                                    {
+                                        "Title": "Yes,this is my book.",
+                                        "Header": "Read the sentences.Write (S) for statements,(Q) for questions,(O) or order,(R) for request and (E) for exclamation.",
+                                        "Option": "",
+                                        "Answer": "S"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "Chapter_name": "Ch-7. From a Railway Carriage",
+                        "Questions_type": [
+                            {
+                                "type": "Short Answer Type Questions",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "Who is the poet of the poem, \"From a Railway Carriage\"?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "When train advances forward, it seems as the soldiers are attacking enemy in a battle field. The train rushes on leaving bridges, houses, fences and ditches behind. It also leaves behind the green fields where horses and cattle are grazing."
+                                    },
+                                    {
+                                        "Title": "How did the poet describe the routes through which a train travels?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "In these lines, poet says that from the window of the compartment of train, he sees a child climbing a steep ground by himself with difficulty. The child was also gathering black berries during climbing."
+                                    },
+                                    {
+                                        "Title": "What does the poet write about the child?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "During the last winter vacation, our class teacher took us on tour to Jaipur and spent a few days there. On 26th December of last year, we were asked to arrive at Mathura station at about seven o’clock in the evening to avail the Puri Express. We boarded the train and it left Mathura Junction just in time. We found that the compartment was full of passengers and piles of luggage with every one of them. Somehow, I managed to stand by the side of a window. The train was running at a great speed. When I looked through the window I forgot everything of the world and completely lost myself. I saw the vast open fields and several trees in the moonlight night. Seeing this unearthly beauty of nature my heart was filled with indescribable pleasure and joy. I was amused seeing the houses and trees passing by very fast from my eyes."
+                                    },
+                                    {
+                                        "Title": "Describe a train journey of your own. What did you see in and outside while travelling?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "Students are request to attempt this question themselves."
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Fill In The Blank",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "The teacher _____ telling a story.",
+                                        "Header": "Fill in the blanks with the right helping verb: is or are.",
+                                        "Option": "",
+                                        "Answer": "is"
+                                    },
+                                    {
+                                        "Title": "Jyoti and Ravi _____ turning cartwheel.",
+                                        "Header": "Fill in the blanks with the right helping verb: is or are.",
+                                        "Option": "",
+                                        "Answer": "are"
+                                    },
+                                    {
+                                        "Title": "Jyoti and Ravi _____ turning cartwheel.",
+                                        "Header": "Fill in the blanks with the right helping verb: is or are.",
+                                        "Option": "",
+                                        "Answer": "are"
+                                    },
+                                    {
+                                        "Title": "The ants _____ marching up the hill.",
+                                        "Header": "Fill in the blanks with the right helping verb: is or are.",
+                                        "Option": "",
+                                        "Answer": "are"
+                                    },
+                                    {
+                                        "Title": "The stars _____ twinkling in the sky.",
+                                        "Header": "Fill in the blanks with the right helping verb: is or are.",
+                                        "Option": "",
+                                        "Answer": "are"
+                                    },
+                                    {
+                                        "Title": "_____<br><img src=\"https://apis.workobservers.com/media/rstp/question-img/Digigyan/ExcellentSeries/English/3rd-71/eng_ch7_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                                        "Header": "Look at the picture below. It shows what was going on yesterday. Write ve sentences to show what was going on. Remember to use the Past Continuous Tense",
+                                        "Option": "",
+                                        "Answer": "Students are requested to perform this activity themselves."
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "True and False",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "The bees was buzzing around the hive.",
+                                        "Header": "Put a tick (T) against the sentences that use the helping verb correctly. Put a cross (F) against the sentences that use the helping verb incorrectly.",
+                                        "Option": "",
+                                        "Answer": "✕"
+                                    },
+                                    {
+                                        "Title": "I was doing my homework.",
+                                        "Header": "Put a tick (T) against the sentences that use the helping verb correctly. Put a cross (F) against the sentences that use the helping verb incorrectly.",
+                                        "Option": "",
+                                        "Answer": "✓"
+                                    },
+                                    {
+                                        "Title": "Ann was planting a tree.",
+                                        "Header": "Put a tick (T) against the sentences that use the helping verb correctly. Put a cross (F) against the sentences that use the helping verb incorrectly.",
+                                        "Option": "",
+                                        "Answer": "✓"
+                                    },
+                                    {
+                                        "Title": "Mona and I was painting.",
+                                        "Header": "Put a tick (T) against the sentences that use the helping verb correctly. Put a cross (F) against the sentences that use the helping verb incorrectly.",
+                                        "Option": "",
+                                        "Answer": "✕"
+                                    },
+                                    {
+                                        "Title": "We were playing.",
+                                        "Header": "Put a tick (T) against the sentences that use the helping verb correctly. Put a cross (F) against the sentences that use the helping verb incorrectly.",
+                                        "Option": "",
+                                        "Answer": "✓"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "Chapter_name": "Ch-8. The Four Friends",
+                        "Questions_type": [
+                            {
+                                "type": "True and False",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "The hunter was sad to see the dead deer.",
+                                        "Header": "Write true or false for the following sentences.",
+                                        "Option": "",
+                                        "Answer": "F"
+                                    },
+                                    {
+                                        "Title": "The friends did what the mouse had told them to do.",
+                                        "Header": "Write true or false for the following sentences.",
+                                        "Option": "",
+                                        "Answer": "T"
+                                    },
+                                    {
+                                        "Title": "The deer chewed the string with which the hunter had tied the tortoise.",
+                                        "Header": "Write true or false for the following sentences.",
+                                        "Option": "",
+                                        "Answer": "F"
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Multiple Choice Questions",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "The four friends lived",
+                                        "Header": "Choose the correct option:",
+                                        "Option": "A) (a) in the forest | B) (b) in the city | C) (c) in the water | D) (d) in the hole",
+                                        "Answer": "(a) in the forest"
+                                    },
+                                    {
+                                        "Title": "The hunter caught a",
+                                        "Header": "Choose the correct option:",
+                                        "Option": "A) (a) deer | B) (b) tortoise | C) (c) crow | D) (d) mouse",
+                                        "Answer": "(b) tortoise"
+                                    },
+                                    {
+                                        "Title": "The hunter put down the tortoise:",
+                                        "Header": "Choose the correct option:",
+                                        "Option": "A) (a) in the middle of the road | B) (b) by the side of the road | C) (c) on the tree | D) (d) under the tree",
+                                        "Answer": "(b) by the side of the road"
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Fill In The Blank",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "\"Something is better than nothing.\" _____",
+                                        "Header": "Who said the following:",
+                                        "Option": "",
+                                        "Answer": "The hunter"
+                                    },
+                                    {
+                                        "Title": "\"I know! I know, how we can save him.\" _____",
+                                        "Header": "Who said the following:",
+                                        "Option": "",
+                                        "Answer": "The mouse"
+                                    },
+                                    {
+                                        "Title": "\" A hunter is carrying our friend, the tortoise.\" _____",
+                                        "Header": "Who said the following:",
+                                        "Option": "",
+                                        "Answer": "The mouse"
+                                    },
+                                    {
+                                        "Title": "\" A dead deer.\" _____",
+                                        "Header": "Who said the following:",
+                                        "Option": "",
+                                        "Answer": "The hunter"
+                                    },
+                                    {
+                                        "Title": "\" I wonder where the mouse is hiding?\" _____",
+                                        "Header": "Who said the following:",
+                                        "Option": "",
+                                        "Answer": "The tortoise"
+                                    },
+                                    {
+                                        "Title": "oppose  _ _____",
+                                        "Header": "Read aloud the words given below. Find out the number of syllables in each, and write O, O-O or O-O-O in front of each word.",
+                                        "Option": "",
+                                        "Answer": "two syllables; O-O"
+                                    },
+                                    {
+                                        "Title": "enclose _ _____",
+                                        "Header": "Read aloud the words given below. Find out the number of syllables in each, and write O, O-O or O-O-O in front of each word.",
+                                        "Option": "",
+                                        "Answer": "two syllables; O-O"
+                                    },
+                                    {
+                                        "Title": "cousin _ _____",
+                                        "Header": "Read aloud the words given below. Find out the number of syllables in each, and write O, O-O or O-O-O in front of each word.",
+                                        "Option": "",
+                                        "Answer": "two syllables; O-O"
+                                    },
+                                    {
+                                        "Title": "decompose _ _____",
+                                        "Header": "Read aloud the words given below. Find out the number of syllables in each, and write O, O-O or O-O-O in front of each word.",
+                                        "Option": "",
+                                        "Answer": "three syllables; O-O-O"
+                                    },
+                                    {
+                                        "Title": "plain _ _____",
+                                        "Header": "Read aloud the words given below. Find out the number of syllables in each, and write O, O-O or O-O-O in front of each word.",
+                                        "Option": "",
+                                        "Answer": "two syllables; O-O"
+                                    },
+                                    {
+                                        "Title": "vacation _ _____",
+                                        "Header": "Read aloud the words given below. Find out the number of syllables in each, and write O, O-O or O-O-O in front of each word.",
+                                        "Option": "",
+                                        "Answer": "three syllables; O-O-O"
+                                    },
+                                    {
+                                        "Title": "sofa _ _____",
+                                        "Header": "Read aloud the words given below. Find out the number of syllables in each, and write O, O-O or O-O-O in front of each word.",
+                                        "Option": "",
+                                        "Answer": "two syllables; O-O"
+                                    },
+                                    {
+                                        "Title": "cold _ _____",
+                                        "Header": "Read aloud the words given below. Find out the number of syllables in each, and write O, O-O or O-O-O in front of each word.",
+                                        "Option": "",
+                                        "Answer": "one syllable; O"
+                                    },
+                                    {
+                                        "Title": "arose _ _____",
+                                        "Header": "Read aloud the words given below. Find out the number of syllables in each, and write O, O-O or O-O-O in front of each word.",
+                                        "Option": "",
+                                        "Answer": "two syllables; O-O"
+                                    },
+                                    {
+                                        "Title": "night _ _____",
+                                        "Header": "Read aloud the words given below. Find out the number of syllables in each, and write O, O-O or O-O-O in front of each word.",
+                                        "Option": "",
+                                        "Answer": "one syllable; O"
+                                    },
+                                    {
+                                        "Title": "to nd s _____",
+                                        "Header": "Find words from the lesson for the following meanings:",
+                                        "Option": "",
+                                        "Answer": "earch"
+                                    },
+                                    {
+                                        "Title": "run away e _____",
+                                        "Header": "Find words from the lesson for the following meanings:",
+                                        "Option": "",
+                                        "Answer": "scape"
+                                    },
+                                    {
+                                        "Title": "catch by fooling t _____",
+                                        "Header": "Find words from the lesson for the following meanings:",
+                                        "Option": "",
+                                        "Answer": "rap"
+                                    },
+                                    {
+                                        "Title": "vanished d _____",
+                                        "Header": "Find words from the lesson for the following meanings:",
+                                        "Option": "",
+                                        "Answer": "isappeared"
+                                    },
+                                    {
+                                        "Title": "fear f _____",
+                                        "Header": "Find words from the lesson for the following meanings:",
+                                        "Option": "",
+                                        "Answer": "right"
+                                    },
+                                    {
+                                        "Title": "t _ rt _ i _ e",
+                                        "Header": "Fill in the missing letters to complete the words from the story.",
+                                        "Option": "",
+                                        "Answer": "Tortoise"
+                                    },
+                                    {
+                                        "Title": "d _ s _ p _ e _ r _ d",
+                                        "Header": "Fill in the missing letters to complete the words from the story.",
+                                        "Option": "",
+                                        "Answer": "Disappeared"
+                                    },
+                                    {
+                                        "Title": "s _ d _ e _ ly",
+                                        "Header": "Fill in the missing letters to complete the words from the story.",
+                                        "Option": "",
+                                        "Answer": "Suddenly"
+                                    },
+                                    {
+                                        "Title": "s _ r _ ng",
+                                        "Header": "Fill in the missing letters to complete the words from the story.",
+                                        "Option": "",
+                                        "Answer": "Strong"
+                                    },
+                                    {
+                                        "Title": "h _ n _ er",
+                                        "Header": "Fill in the missing letters to complete the words from the story.",
+                                        "Option": "",
+                                        "Answer": "Hunter"
+                                    },
+                                    {
+                                        "Title": "e _ cl _ _ me _",
+                                        "Header": "Fill in the missing letters to complete the words from the story.",
+                                        "Option": "",
+                                        "Answer": "Exclaimed"
+                                    },
+                                    {
+                                        "Title": "m _ s _ ak _ n",
+                                        "Header": "Fill in the missing letters to complete the words from the story.",
+                                        "Option": "",
+                                        "Answer": "Whistle"
+                                    },
+                                    {
+                                        "Title": "i _ st _ _ t",
+                                        "Header": "Fill in the missing letters to complete the words from the story.",
+                                        "Option": "",
+                                        "Answer": "Instant"
+                                    },
+                                    {
+                                        "Title": "crow _____",
+                                        "Header": "Fill in the rhyming words.",
+                                        "Option": "",
+                                        "Answer": "Brow"
+                                    },
+                                    {
+                                        "Title": "mouse _____",
+                                        "Header": "Fill in the rhyming words.",
+                                        "Option": "",
+                                        "Answer": "House"
+                                    },
+                                    {
+                                        "Title": "lie _____",
+                                        "Header": "Fill in the rhyming words.",
+                                        "Option": "",
+                                        "Answer": "Tie"
+                                    },
+                                    {
+                                        "Title": "catch _____",
+                                        "Header": "Fill in the rhyming words.",
+                                        "Option": "",
+                                        "Answer": "Match"
+                                    },
+                                    {
+                                        "Title": "hide _____",
+                                        "Header": "Fill in the rhyming words.",
+                                        "Option": "",
+                                        "Answer": "Ride"
+                                    },
+                                    {
+                                        "Title": "save _____",
+                                        "Header": "Fill in the rhyming words.",
+                                        "Option": "",
+                                        "Answer": "Gave"
+                                    },
+                                    {
+                                        "Title": "man _____",
+                                        "Header": "Now,write the plurals of these words:",
+                                        "Option": "",
+                                        "Answer": "men"
+                                    },
+                                    {
+                                        "Title": "goose _____",
+                                        "Header": "Now,write the plurals of these words:",
+                                        "Option": "",
+                                        "Answer": "geese"
+                                    },
+                                    {
+                                        "Title": "woman _____",
+                                        "Header": "Now,write the plurals of these words:",
+                                        "Option": "",
+                                        "Answer": "women"
+                                    },
+                                    {
+                                        "Title": "child _____",
+                                        "Header": "Now,write the plurals of these words:",
+                                        "Option": "",
+                                        "Answer": "children"
+                                    },
+                                    {
+                                        "Title": "tooth _____",
+                                        "Header": "Now,write the plurals of these words:",
+                                        "Option": "",
+                                        "Answer": "teeth"
+                                    },
+                                    {
+                                        "Title": "foot _____",
+                                        "Header": "Now,write the plurals of these words:",
+                                        "Option": "",
+                                        "Answer": "feet"
+                                    },
+                                    {
+                                        "Title": "ox _____",
+                                        "Header": "Now,write the plurals of these words:",
+                                        "Option": "",
+                                        "Answer": "oxen"
+                                    },
+                                    {
+                                        "Title": "louse _____",
+                                        "Header": "Now,write the plurals of these words:",
+                                        "Option": "",
+                                        "Answer": "lice"
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Short Answer Type Questions",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "Who were the four friends and where did they live ?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "The four friends were- a crow, a tortoise, a mouse and a deer. They lived in the dense forest of Gir."
+                                    },
+                                    {
+                                        "Title": "Who found out that the tortoise was in trouble?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "The mouse found that the tortoise was in trouble."
+                                    },
+                                    {
+                                        "Title": "Who planned to save the tortoise?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "The mouse planned to save the tortoise."
+                                    },
+                                    {
+                                        "Title": "How did the tortoise escape?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "Seeing the deer lying in the middle of the road and the crow pecking over him, the hunter assumed it to be dead and he put the tortoise which was tied to a stick at the side of the road. As soon as the hunter went to pick the deer up, the mouse cut through the string and freed the tortoise so that it could run away. In this manner, the tortoise escaped"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "Chapter_name": "Ch-9. The Wind",
+                        "Questions_type": [
+                            {
+                                "type": "Short Answer Type Questions",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "Who is the poet of the poem, ‘The Wind’?",
+                                        "Header": "Answer the following questions about the poem:",
+                                        "Option": "",
+                                        "Answer": "James Reeves is the poet of the poem ‘The Wind’."
+                                    },
+                                    {
+                                        "Title": "What does the wind do when its angry?",
+                                        "Header": "Answer the following questions about the poem:",
+                                        "Option": "",
+                                        "Answer": "When it is angry, the wind can cause widespread destruction."
+                                    },
+                                    {
+                                        "Title": "“Steal through the garden And not wake the owers.” Explain these lines from the poem.",
+                                        "Header": "Answer the following questions about the poem:",
+                                        "Option": "",
+                                        "Answer": "Meaning: Sneak through the garden without disturbing the flowers."
+                                    },
+                                    {
+                                        "Title": "Pick out four pairs of rhyming words from the poem; For example sink-pink.a. _____ b. _____ c._____ d. _____",
+                                        "Header": "Explain",
+                                        "Option": "",
+                                        "Answer": "Flowers do not sleep like the animals do but they might take a bit of a rest at night  because photosynthesis takes a break. a- key : tree, b- towers : flowers, shake : wake, riot : quiet  | a. drive storm-clouds, b- shake tall towers, c- seas I can move, d- ship I can sink"
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Fill In The Blank",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "_____<br><img src=\"https://apis.workobservers.com/media/rstp/question-img/Digigyan/ExcellentSeries/English/3rd-71/eng_ch9_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                                        "Header": "Look at the pictures below and make new words:",
+                                        "Option": "",
+                                        "Answer": "Goldfish"
+                                    },
+                                    {
+                                        "Title": "_____<br><img src=\"https://apis.workobservers.com/media/rstp/question-img/Digigyan/ExcellentSeries/English/3rd-71/eng_ch9_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                                        "Header": "Look at the pictures below and make new words:",
+                                        "Option": "",
+                                        "Answer": "Goldfish"
+                                    },
+                                    {
+                                        "Title": "_____<br><img src=\"https://apis.workobservers.com/media/rstp/question-img/Digigyan/ExcellentSeries/English/3rd-71/eng_ch9_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                                        "Header": "Look at the pictures below and make new words:",
+                                        "Option": "",
+                                        "Answer": "Snowman"
+                                    },
+                                    {
+                                        "Title": "_____<br><img src=\"https://apis.workobservers.com/media/rstp/question-img/Digigyan/ExcellentSeries/English/3rd-71/eng_ch9_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                                        "Header": "Look at the pictures below and make new words:",
+                                        "Option": "",
+                                        "Answer": "Notebook"
+                                    },
+                                    {
+                                        "Title": "_____<br><img src=\"https://apis.workobservers.com/media/rstp/question-img/Digigyan/ExcellentSeries/English/3rd-71/eng_ch9_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                                        "Header": "Look at the pictures below and make new words:",
+                                        "Option": "",
+                                        "Answer": "Baseball"
+                                    },
+                                    {
+                                        "Title": "_____<br><img src=\"https://apis.workobservers.com/media/rstp/question-img/Digigyan/ExcellentSeries/English/3rd-71/eng_ch9_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                                        "Header": "Look at the pictures below and make new words:",
+                                        "Option": "",
+                                        "Answer": "Pancake"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "Chapter_name": "Ch-10. Little Arjuna and His Dreams",
+                        "Questions_type": [
+                            {
+                                "type": "True and False",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "Arjuna was walking back home after school when he found a blue band.",
+                                        "Header": "Mark these statements as ‘T’ for true and ‘F’ for false",
+                                        "Option": "",
+                                        "Answer": "T"
+                                    },
+                                    {
+                                        "Title": "Arjuna slipped the band on his wrist.",
+                                        "Header": "Mark these statements as ‘T’ for true and ‘F’ for false",
+                                        "Option": "",
+                                        "Answer": "T"
+                                    },
+                                    {
+                                        "Title": "Arjuna realised that he was wearing a yellow silk dhoti.",
+                                        "Header": "Mark these statements as ‘T’ for true and ‘F’ for false",
+                                        "Option": "",
+                                        "Answer": "T"
+                                    },
+                                    {
+                                        "Title": "Arjuna had a gold bowstring on his shoulders.",
+                                        "Header": "Mark these statements as ‘T’ for true and ‘F’ for false",
+                                        "Option": "",
+                                        "Answer": "F"
+                                    },
+                                    {
+                                        "Title": "Arjuna hit the thief with his arrow.",
+                                        "Header": "Mark these statements as ‘T’ for true and ‘F’ for false",
+                                        "Option": "",
+                                        "Answer": "T"
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Short Answer Type Questions",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "How did Arjuna nd the band? what colour was the band ?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "One afternoon, while walking home from school, Arjuna saw something flashing in the grass. On taking a closer look, he found a band. It was bright blue in colour."
+                                    },
+                                    {
+                                        "Title": "What were the changes that took place when Arjuna slipped the band on his wrist?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "As Arjuna slipped the band on his wrist, immediately everything around him started spinning and he could hardly stand. When things became steady again, he realized that something was different."
+                                    },
+                                    {
+                                        "Title": "How did Arjuna help the girl?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "Arjuna turned to find a blind girl crying loudly. A thief had snatched her pet dog and ran away. Arjuna aimed his arrow at the thief which hit him and he fell down. The dog wriggled from his arms and came back to his mistress, the blind girl. In this manner, Arjuna helped the girl."
+                                    },
+                                    {
+                                        "Title": "What did he remember about Arjuna, the Pandavas’ from the stories that his grandmother had told him?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "From the many Mahabharata stories his grandmother had told Arjun, he remembered that all the Pandava brothers were great warriors. But, Arjuna with his bow, was the best archer of them all and he was renowned to fight for justice and help anyone in trouble."
+                                    },
+                                    {
+                                        "Title": "How was Arjuna awakened?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "Arjuna was pleased that the blind girl had thanked him for helping her. He was also puzzled because he wondered that why the girl called him Arjuna when he had not told his name to her."
+                                    },
+                                    {
+                                        "Title": "<img src=\"https://apis.workobservers.com/media/rstp/question-img/Digigyan/ExcellentSeries/English/3rd-71/eng_ch10_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                                        "Header": "Number these pictures from 1 to 6 to show the order in which the events happened in the story?",
+                                        "Option": "",
+                                        "Answer": "1, 4, 5, 2, 6, 3"
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Fill In The Blank",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "brushed _____",
+                                        "Header": "Read the following words aloud. Write t, d, or id in front of them according to their -ed sounds. One has been done for you.",
+                                        "Option": "",
+                                        "Answer": "d"
+                                    },
+                                    {
+                                        "Title": "warmed _____",
+                                        "Header": "Read the following words aloud. Write t, d, or id in front of them according to their -ed sounds. One has been done for you.",
+                                        "Option": "",
+                                        "Answer": "d"
+                                    },
+                                    {
+                                        "Title": "played _____",
+                                        "Header": "Read the following words aloud. Write t, d, or id in front of them according to their -ed sounds. One has been done for you.",
+                                        "Option": "",
+                                        "Answer": "d"
+                                    },
+                                    {
+                                        "Title": "painted _____",
+                                        "Header": "Read the following words aloud. Write t, d, or id in front of them according to their -ed sounds. One has been done for you.",
+                                        "Option": "",
+                                        "Answer": "id"
+                                    },
+                                    {
+                                        "Title": "showed _____",
+                                        "Header": "Read the following words aloud. Write t, d, or id in front of them according to their -ed sounds. One has been done for you.",
+                                        "Option": "",
+                                        "Answer": "e"
+                                    },
+                                    {
+                                        "Title": "liked _____",
+                                        "Header": "Read the following words aloud. Write t, d, or id in front of them according to their -ed sounds. One has been done for you.",
+                                        "Option": "",
+                                        "Answer": "t"
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Match the Following",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "Heroine",
+                                        "Header": "Match the feminine gender with the masculine gender.",
+                                        "Option": "",
+                                        "Answer": "Hero"
+                                    },
+                                    {
+                                        "Title": "Wife",
+                                        "Header": "Match the feminine gender with the masculine gender.",
+                                        "Option": "",
+                                        "Answer": "Husband"
+                                    },
+                                    {
+                                        "Title": "Queen",
+                                        "Header": "Match the feminine gender with the masculine gender.",
+                                        "Option": "",
+                                        "Answer": "King"
+                                    },
+                                    {
+                                        "Title": "Mare",
+                                        "Header": "Match the feminine gender with the masculine gender.",
+                                        "Option": "",
+                                        "Answer": "Horse"
+                                    },
+                                    {
+                                        "Title": "Landlady",
+                                        "Header": "Match the feminine gender with the masculine gender.",
+                                        "Option": "",
+                                        "Answer": "Landlord"
+                                    },
+                                    {
+                                        "Title": "Manageress",
+                                        "Header": "Match the feminine gender with the masculine gender.",
+                                        "Option": "",
+                                        "Answer": "Manager"
+                                    },
+                                    {
+                                        "Title": "Hostess",
+                                        "Header": "Match the feminine gender with the masculine gender.",
+                                        "Option": "",
+                                        "Answer": "Host"
+                                    },
+                                    {
+                                        "Title": "Mistress",
+                                        "Header": "Match the feminine gender with the masculine gender.",
+                                        "Option": "",
+                                        "Answer": "Mister"
+                                    },
+                                    {
+                                        "Title": "Widow",
+                                        "Header": "Match the feminine gender with the masculine gender.",
+                                        "Option": "",
+                                        "Answer": "Widower"
+                                    },
+                                    {
+                                        "Title": "Millionairess",
+                                        "Header": "Match the feminine gender with the masculine gender.",
+                                        "Option": "",
+                                        "Answer": "Millionaire"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "Chapter_name": "Ch-11. The Merchants Purse",
+                        "Questions_type": [
+                            {
+                                "type": "Fill In The Blank",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "The poor old woman found a _____ .",
+                                        "Header": "Fill in the blanks with the right choice of words from the passage:",
+                                        "Option": "",
+                                        "Answer": "purse"
+                                    },
+                                    {
+                                        "Title": "The merchant lost his _____ at the _____ .",
+                                        "Header": "Fill in the blanks with the right choice of words from the passage:",
+                                        "Option": "",
+                                        "Answer": "purse, market place"
+                                    },
+                                    {
+                                        "Title": "The purse had _____ gold coins.",
+                                        "Header": "Fill in the blanks with the right choice of words from the passage:",
+                                        "Option": "",
+                                        "Answer": "hundred"
+                                    },
+                                    {
+                                        "Title": "The merchant said he would give a _____ to anyone who found his purse.",
+                                        "Header": "Fill in the blanks with the right choice of words from the passage:",
+                                        "Option": "",
+                                        "Answer": "reward"
+                                    },
+                                    {
+                                        "Title": "The old woman decided to go to the _____ .",
+                                        "Header": "Fill in the blanks with the right choice of words from the passage:",
+                                        "Option": "",
+                                        "Answer": "queen’s palace"
+                                    },
+                                    {
+                                        "Title": "The _____ helped the old woman.",
+                                        "Header": "Fill in the blanks with the right choice of words from the passage:",
+                                        "Option": "",
+                                        "Answer": "queen"
+                                    },
+                                    {
+                                        "Title": "s _ _",
+                                        "Header": "Fill in the blanks using 'ee' or 'ea'.",
+                                        "Option": "",
+                                        "Answer": "see/sea"
+                                    },
+                                    {
+                                        "Title": "kn_ _",
+                                        "Header": "Fill in the blanks using 'ee' or 'ea'.",
+                                        "Option": "",
+                                        "Answer": "knee"
+                                    },
+                                    {
+                                        "Title": "gr _ _ se",
+                                        "Header": "Fill in the blanks using 'ee' or 'ea'.",
+                                        "Option": "",
+                                        "Answer": "grease"
+                                    },
+                                    {
+                                        "Title": "t _ _",
+                                        "Header": "Fill in the blanks using 'ee' or 'ea'.",
+                                        "Option": "",
+                                        "Answer": "tea"
+                                    },
+                                    {
+                                        "Title": "sp_ _ d",
+                                        "Header": "Fill in the blanks using 'ee' or 'ea'.",
+                                        "Option": "",
+                                        "Answer": "speed"
+                                    },
+                                    {
+                                        "Title": "pl _ _ se",
+                                        "Header": "Fill in the blanks using 'ee' or 'ea'.",
+                                        "Option": "",
+                                        "Answer": "please"
+                                    },
+                                    {
+                                        "Title": "sp _ _ k",
+                                        "Header": "Fill in the blanks using 'ee' or 'ea'.",
+                                        "Option": "",
+                                        "Answer": "speak"
+                                    },
+                                    {
+                                        "Title": "cr_ _ te",
+                                        "Header": "Fill in the blanks using 'ee' or 'ea'.",
+                                        "Option": "",
+                                        "Answer": "create"
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Short Answer Type Questions",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "What do you understand by the word \"reward\"?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "Reward means a thing given in recognition of service, effort or achievement."
+                                    },
+                                    {
+                                        "Title": "Who decided to \"reward\" and why?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "The rich merchant decided to give a reward to one who would find his purse which was lost."
+                                    },
+                                    {
+                                        "Title": "Why did the queen listen to the old woman and the merchant?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "The queen listened to the old woman and the merchant because the old women had gone to her to seek justice."
+                                    },
+                                    {
+                                        "Title": "Did the old woman get her reward?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "Yes, the old woman finally got her reward."
+                                    },
+                                    {
+                                        "Title": "What kind of a man was the merchant?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "The rich merchant was a dishonest and greedy man."
+                                    },
+                                    {
+                                        "Title": "How did the merchant try to cheat the old woman?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "The merchant tried to cheat the old woman by telling her that she had already got her reward because his purse contained two hundred gold coins, while in reality it contained only hundred gold coins which were returned by the old woman to the rich merchant."
+                                    },
+                                    {
+                                        "Title": "What happened to the merchant at the end of the story?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "At the end of the story, the rich merchant was punished for his dishonesty and greed."
+                                    },
+                                    {
+                                        "Title": "The queen listened to both – the merchant and the old woman. What does this incident tell you about the queen?",
+                                        "Header": "ink and Answer:",
+                                        "Option": "",
+                                        "Answer": "This incident tells that the queen was judicious and kind."
+                                    },
+                                    {
+                                        "Title": "If you nd something in your school or class and it does not belong to you, what will you do?",
+                                        "Header": "ink and Answer:",
+                                        "Option": "",
+                                        "Answer": "I will immediately return it to its owner."
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "Chapter_name": "Ch-12. A Letter",
+                        "Questions_type": [
+                            {
+                                "type": "Short Answer Type Questions",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "Who is the poet of the poem, ‘A Letter’?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "Margaret G Rhodes is the poet of the poem ‘A Letter’."
+                                    },
+                                    {
+                                        "Title": "When was the last time you had written a letter to your loved ones?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "The last time I wrote a letter to my loved ones was when I was very small. Nowadays, people use email in place of writing a letter."
+                                    },
+                                    {
+                                        "Title": "What is the poet comparing the letter with?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "The poet is comparing it with the person she likes the most."
+                                    },
+                                    {
+                                        "Title": "What is the best way to write a letter?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "The best way to write a letter is to put the date and address clearly and then write the contents of the letter."
+                                    },
+                                    {
+                                        "Title": "What is difference between a letter and an email?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "Difference between letter and email: 1. Email means electronic mail, i.e., mail sent through computer with the help of the Internet, whereas Letter is something which is written on paper."
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Fill In The Blank",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "We were slow to climb up the mountain.We climbed _____ .",
+                                        "Header": "Complete the sentences with –ly words.",
+                                        "Option": "",
+                                        "Answer": "slowly"
+                                    },
+                                    {
+                                        "Title": "The doctor was very gentle.He spoke _____ to the patients.",
+                                        "Header": "Complete the sentences with –ly words.",
+                                        "Option": "",
+                                        "Answer": "gently"
+                                    },
+                                    {
+                                        "Title": "The child was sad.He looked _____ to us.",
+                                        "Header": "Complete the sentences with –ly words.",
+                                        "Option": "",
+                                        "Answer": "sadly"
+                                    },
+                                    {
+                                        "Title": "The mother’s voice was soft. She spoke _____ to her child.",
+                                        "Header": "Complete the sentences with –ly words.",
+                                        "Option": "",
+                                        "Answer": "softly"
+                                    },
+                                    {
+                                        "Title": "He is a quick worker.He works _____ .",
+                                        "Header": "Complete the sentences with –ly words.",
+                                        "Option": "",
+                                        "Answer": "laboriously"
+                                    },
+                                    {
+                                        "Title": "P A I N T __ __",
+                                        "Header": "Complete the words with –ER or –OR.",
+                                        "Option": "",
+                                        "Answer": "PAINTER"
+                                    },
+                                    {
+                                        "Title": "C R E A T __ __",
+                                        "Header": "Complete the words with –ER or –OR.",
+                                        "Option": "",
+                                        "Answer": "CREATOR"
+                                    },
+                                    {
+                                        "Title": "D O C T __ __",
+                                        "Header": "Complete the words with –ER or –OR.",
+                                        "Option": "",
+                                        "Answer": "DOCTOR"
+                                    },
+                                    {
+                                        "Title": "D I R E C T __ __",
+                                        "Header": "Complete the words with –ER or –OR.",
+                                        "Option": "",
+                                        "Answer": "DIRECTOR"
+                                    },
+                                    {
+                                        "Title": "B A R B __ __",
+                                        "Header": "Complete the words with –ER or –OR.",
+                                        "Option": "",
+                                        "Answer": "BARBER"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "Chapter_name": "Ch-13. The Parrot Who Would Not Talk",
+                        "Questions_type": [
+                            {
+                                "type": "Short Answer Type Questions",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "Who is the author of the story, \" The Parrot Who Would Not Talk\"?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "Ruskin Bond is the author of the story “The Parrot Who Would Not Talk”."
+                                    },
+                                    {
+                                        "Title": "Why do you think Granny and Grandfather were not keen on keeping a caged bird as a pet?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "I think that Granny and Grandfather were not keen on keeping a caged bird as pet because probably they understood that keeping a bird in a cage is cruelty."
+                                    },
+                                    {
+                                        "Title": "How was Aunt Ruby's parrot different from other pet parrots?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "Aunt Ruby’s parrot was different from other parrots because as she tried to teach him to talk, he did not like it and backed away with anger."
+                                    },
+                                    {
+                                        "Title": "When Aunt Ruby saw that the parrot had come back, what did she think?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "When Aunt Ruby saw that the parrot had come back, she thought that he must have missed her so he has come back."
+                                    },
+                                    {
+                                        "Title": "What did the parrot do to make Aunt Ruby's face ruby-red?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "The parrot glared at Aunt Ruby and screamed at her in her own familiar tones, “You are useless! Can’t talk, can’t sing, can’t dance!” This made Aunt Ruby’s face ruby-red."
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Fill In The Blank",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "When I was growing up in _____ , almost everyone kept a _____ .",
+                                        "Header": "Complete the sentences by using right words from the passage.",
+                                        "Option": "",
+                                        "Answer": "Mussoorie, pet parrot or parakeet"
+                                    },
+                                    {
+                                        "Title": "Birds become great _____ .",
+                                        "Header": "Complete the sentences by using right words from the passage.",
+                                        "Option": "",
+                                        "Answer": "talkers"
+                                    },
+                                    {
+                                        "Title": "Bi rds would say things like _____ or _____ .",
+                                        "Header": "Complete the sentences by using right words from the passage.",
+                                        "Option": "",
+                                        "Answer": "“Study, child, study” or “Don’t be greedy! Don’t be greedy!”"
+                                    },
+                                    {
+                                        "Title": "A parrot was brought by Aunt _____ .",
+                                        "Header": "Complete the sentences by using right words from the passage.",
+                                        "Option": "",
+                                        "Answer": "Ruby"
+                                    },
+                                    {
+                                        "Title": "The sound that a Parrot make is called a _____ .",
+                                        "Header": "Complete the sentences by using right words from the passage.",
+                                        "Option": "",
+                                        "Answer": "squak"
+                                    },
+                                    {
+                                        "Title": "greedy : _____",
+                                        "Header": "Make sentences of your own with the following words from the  story.",
+                                        "Option": "",
+                                        "Answer": "We should not be greedy."
+                                    },
+                                    {
+                                        "Title": "caged : _____",
+                                        "Header": "Make sentences of your own with the following words from the  story.",
+                                        "Option": "",
+                                        "Answer": "Birds should not be caged because this is cruelty to them."
+                                    },
+                                    {
+                                        "Title": "in charge : _____",
+                                        "Header": "Make sentences of your own with the following words from the  story.",
+                                        "Option": "",
+                                        "Answer": "I was made in charge of the trip."
+                                    },
+                                    {
+                                        "Title": "loose : _____",
+                                        "Header": "Make sentences of your own with the following words from the  story.",
+                                        "Option": "",
+                                        "Answer": "My trousers were a bit loose around"
+                                    },
+                                    {
+                                        "Title": "visited : _____",
+                                        "Header": "Make sentences of your own with the following words from the  story.",
+                                        "Option": "",
+                                        "Answer": "We visited the Kapoors last week."
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "Chapter_name": "Ch-14. The Pleasant Land of Counterpane",
+                        "Questions_type": [
+                            {
+                                "type": "Short Answer Type Questions",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "Why was the poet lying in bed?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "The poet was lying in the bed because he was sick."
+                                    },
+                                    {
+                                        "Title": "What did the poet do to keep himself happy?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "The poet kept all his toys beside him to keep himself happy."
+                                    },
+                                    {
+                                        "Title": "What did all the soldiers do?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "The poet’s soldiers went through the hills among the bed clothes, with different uniforms and drills."
+                                    },
+                                    {
+                                        "Title": "Where did all the activities of the toys take place?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "All the activities of the toys took place on the bed where the poet lay sick."
+                                    },
+                                    {
+                                        "Title": "What does the poet compare himself to?",
+                                        "Header": "Answer the following questions:",
+                                        "Option": "",
+                                        "Answer": "The poet compares himself to a great giant who stayed still."
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "Fill In The Blank",
+                                "subject_name": "English",
+                                "Questions": [
+                                    {
+                                        "Title": "unwell s _____",
+                                        "Header": "Find the words from the poem for the following meanings:",
+                                        "Option": "",
+                                        "Answer": "Sick"
+                                    },
+                                    {
+                                        "Title": "made of wood w_____",
+                                        "Header": "Find the words from the poem for the following meanings:",
+                                        "Option": "",
+                                        "Answer": "Wooden"
+                                    },
+                                    {
+                                        "Title": "observed, saw w______",
+                                        "Header": "Find the words from the poem for the following meanings:",
+                                        "Option": "",
+                                        "Answer": "Watched"
+                                    },
+                                    {
+                                        "Title": "pi_ _ o_s",
+                                        "Header": "Fill in the missing letters to complete the spellings of words from the poem:",
+                                        "Option": "",
+                                        "Answer": "Pillows"
+                                    },
+                                    {
+                                        "Title": "s_m_t__m",
+                                        "Header": "Fill in the missing letters to complete the spellings of words from the poem:",
+                                        "Option": "",
+                                        "Answer": "Sometimes"
+                                    },
+                                    {
+                                        "Title": "s_l_i_rs",
+                                        "Header": "Fill in the missing letters to complete the spellings of words from the poem:",
+                                        "Option": "",
+                                        "Answer": "Soldiers"
+                                    },
+                                    {
+                                        "Title": "b_o_g_t",
+                                        "Header": "Fill in the missing letters to complete the spellings of words from the poem:",
+                                        "Option": "",
+                                        "Answer": "Brought"
+                                    },
+                                    {
+                                        "Title": "p_eas_nt",
+                                        "Header": "Fill in the missing letters to complete the spellings of words from the poem:",
+                                        "Option": "",
+                                        "Answer": "Pleasant"
+                                    },
+                                    {
+                                        "Title": "c_u_t__r__a_e",
+                                        "Header": "Fill in the missing letters to complete the spellings of words from the poem:",
+                                        "Option": "",
+                                        "Answer": "Counterpane"
+                                    },
+                                    {
+                                        "Title": "u_i_o_m",
+                                        "Header": "Fill in the missing letters to complete the spellings of words from the poem:",
+                                        "Option": "",
+                                        "Answer": "Uniform"
+                                    },
+                                    {
+                                        "Title": "pa_t_d",
+                                        "Header": "Fill in the missing letters to complete the spellings of words from the poem:",
+                                        "Option": "",
+                                        "Answer": "Planted"
+                                    },
+                                    {
+                                        "Title": "bed _____",
+                                        "Header": "Fill in the blanks with the rhyming words from the poem.",
+                                        "Option": "",
+                                        "Answer": "Red"
+                                    },
+                                    {
+                                        "Title": "lay _____",
+                                        "Header": "Fill in the blanks with the rhyming words from the poem.",
+                                        "Option": "",
+                                        "Answer": "Hay"
+                                    },
+                                    {
+                                        "Title": "drill _____",
+                                        "Header": "Fill in the blanks with the rhyming words from the poem.",
+                                        "Option": "",
+                                        "Answer": "Thrill"
+                                    },
+                                    {
+                                        "Title": "fleet _____",
+                                        "Header": "Fill in the blanks with the rhyming words from the poem.",
+                                        "Option": "",
+                                        "Answer": "Greet"
+                                    },
+                                    {
+                                        "Title": "hill _____",
+                                        "Header": "Fill in the blanks with the rhyming words from the poem.",
+                                        "Option": "",
+                                        "Answer": "Rill"
+                                    },
+                                    {
+                                        "Title": "toy _____",
+                                        "Header": "Fill in the blanks with the rhyming words from the poem.",
+                                        "Option": "",
+                                        "Answer": "Boy"
+                                    },
+                                    {
+                                        "Title": "When I _____ head.",
+                                        "Header": "Complete the following lines of the poem:",
+                                        "Option": "",
+                                        "Answer": "When I was sick and lay in bed, I had two pillows at my head"
+                                    },
+                                    {
+                                        "Title": "All up _____ sheet.",
+                                        "Header": "Complete the following lines of the poem:",
+                                        "Option": "",
+                                        "Answer": "All up and down among the sheets;"
+                                    },
+                                    {
+                                        "Title": "I was _____ pillow hill.",
+                                        "Header": "Complete the following lines of the poem:",
+                                        "Option": "",
+                                        "Answer": "I was the giant great and still, That sits upon the pillow-hill"
+                                    },
+                                    {
+                                        "Title": "The Pleasant _____ .",
+                                        "Header": "Complete the following lines of the poem:",
+                                        "Option": "",
+                                        "Answer": "The peasant land of counterpane"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    ]
+}

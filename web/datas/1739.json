@@ -1,0 +1,2632 @@
+{
+  "PR_BOOK_ID": 1739,
+  "PR_CATEGORY": "New Covenant Publications",
+  "PR_CLASS": "2nd",
+  "PR_SUBJECT": "Environment Studies",
+  "PR_NAME": "Life Around Us - 2",
+  "PR_ICON": "./media/cover-page/New Covenant_Life Around Us_EVS-2_Title_page-0001_3DHCBez.jpg",
+  "PR_TG_DATA": [
+    {
+      "TG_QUESTIONS": {
+        "Chapter_list": [
+          {
+            "Chapter_name": "Ch-1. Living and Non-living",
+            "Questions_type": [
+              {
+                "type": "Tick the correct answers",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "Which of the following cannot survive without food?",
+                    "Header": "Tick (\u2713) the correct answer.",
+                    "Option": "A) a. Cup | B) b. Dog | C) c. Pen | D) d. Laptop",
+                    "Answer": "b. Dog"
+                  },
+                  {
+                    "Title": "After many years, which of the following remains the same in size?",
+                    "Header": "Tick (\u2713) the correct answer.",
+                    "Option": "A) a. Plant | B) b. Car | C) c. Cat | D) d. Fish",
+                    "Answer": "b. Car"
+                  },
+                  {
+                    "Title": "Which of the following is correct about living things?",
+                    "Header": "Tick (\u2713) the correct answer.",
+                    "Option": "A) a. Living things do not reproduce. | B) b. Living things remain the same in size. | C) c. Living things cannot move on their own. | D) d. Living things need food to stay alive.",
+                    "Answer": "d. Living things need food to stay alive."
+                  },
+                  {
+                    "Title": "What does a living thing breathe in?",
+                    "Header": "Tick (\u2713) the correct answer.",
+                    "Option": "A) a. Water | B) b. Air | C) c. Food | D) d. Seeds",
+                    "Answer": "b. Air"
+                  },
+                  {
+                    "Title": "Which of the following statements is false?",
+                    "Header": "Tick (\u2713) the correct answer.",
+                    "Option": "A) a. An eraser can give birth to young ones. | B) b. A mango tree cannot move from one place to another. | C) c. A butterfly is a living thing. | D) d. A pup can grow into a dog.",
+                    "Answer": "a. An eraser can give birth to young ones."
+                  }
+                ]
+              },
+              {
+                "type": "Fill in the blanks",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "Plants, human beings and animals are _____ things.",
+                    "Header": "Fill in the blanks.(grow plants living water non-living)",
+                    "Option": "",
+                    "Answer": "living"
+                  },
+                  {
+                    "Title": "Animals move from one place to another, but _____ do not move.",
+                    "Header": "Fill in the blanks.(grow plants living water non-living)",
+                    "Option": "",
+                    "Answer": "plants"
+                  },
+                  {
+                    "Title": "A pen cannot move on its own because it is a _____ thing.",
+                    "Header": "Fill in the blanks.(grow plants living water non-living)",
+                    "Option": "",
+                    "Answer": "non-living"
+                  },
+                  {
+                    "Title": "Living things need food and _____ to stay alive.",
+                    "Header": "Fill in the blanks.(grow plants living water non-living)",
+                    "Option": "",
+                    "Answer": "water"
+                  },
+                  {
+                    "Title": "A table cannot _____ .",
+                    "Header": "Fill in the blanks.(grow plants living water non-living)",
+                    "Option": "",
+                    "Answer": "grow"
+                  }
+                ]
+              },
+              {
+                "type": "Miscellaneous",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch1_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Write \u2018L\u2019 for living and \u2018N\u2019 for non-living things.",
+                    "Option": "",
+                    "Answer": "N N L L N N L"
+                  }
+                ]
+              },
+              {
+                "type": "\tShort answer type questions\t",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "What are living things?",
+                    "Header": "Answer the following questions :",
+                    "Option": "",
+                    "Answer": "Living things are those that can move from one place to another, eat food and grow over time. Ex-Human beings, animals"
+                  },
+                  {
+                    "Title": "What are non-living things?",
+                    "Header": "Answer the following questions :",
+                    "Option": "",
+                    "Answer": "Non-living things are those that are stationary, don't eat food and don't grow over time. Ex-Chair, bed"
+                  },
+                  {
+                    "Title": "Why do animals move from place to place?",
+                    "Header": "Answer the following questions :",
+                    "Option": "",
+                    "Answer": "Animals move from place to place in search of food, water and shelter."
+                  },
+                  {
+                    "Title": "How do green plants make their food?",
+                    "Header": "Answer the following questions :",
+                    "Option": "",
+                    "Answer": "Green plants make their food by the process of photosynthesis."
+                  },
+                  {
+                    "Title": "Write the differences between living and non-living things.",
+                    "Header": "Answer the following questions :",
+                    "Option": "",
+                    "Answer": "Difference between living and non living things: Living Things- Living things move from one place to another.  Living things eat  food.  Living things grow over time. , Non-Living Things- Non living things remain stationary. Non-living things  don't eat food. Non-living things don't grow over time."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Chapter_name": "Ch-2. Our Body",
+            "Questions_type": [
+              {
+                "type": "Tick the correct answers",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "Which of the following is not an internal organ?",
+                    "Header": "Tick (\u2713) the correct answer.",
+                    "Option": "A) a. Brain | B) b. Heart | C) c. Stomach | D) d. Eyes",
+                    "Answer": "d. Eyes"
+                  },
+                  {
+                    "Title": "Which body part helps us to think?",
+                    "Header": "Tick (\u2713) the correct answer.",
+                    "Option": "A) a. Bones | B) b. Brain | C) c. Muscles | D) d. Legs",
+                    "Answer": "b. Brain"
+                  },
+                  {
+                    "Title": "Which body part helps us to digest our food?",
+                    "Header": "Tick (\u2713) the correct answer.",
+                    "Option": "A) a. Chest | B) b. Knee | C) c. Stomach | D) d. Skin",
+                    "Answer": "c. Stomach"
+                  },
+                  {
+                    "Title": "Which body part helps us to move?",
+                    "Header": "Tick (\u2713) the correct answer.",
+                    "Option": "A) a. Knee | B) b. Brain | C) c. Hands | D) d. Legs",
+                    "Answer": "d. Legs"
+                  },
+                  {
+                    "Title": "Which of the following pumps blood to all the parts of the body?",
+                    "Header": "Tick (\u2713) the correct answer.",
+                    "Option": "A) a. Skin | B) b. Heart | C) c. Stomach | D) d. Eyes",
+                    "Answer": "b. Heart"
+                  }
+                ]
+              },
+              {
+                "type": "Fill in the blanks",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "The air we breathe goes to our _____.",
+                    "Header": "Fill in the blanks.(brain nose chest stomach 206)",
+                    "Option": "",
+                    "Answer": "nose"
+                  },
+                  {
+                    "Title": "After we swallow our food, it goes to our _____.",
+                    "Header": "Fill in the blanks.(brain nose chest stomach 206)",
+                    "Option": "",
+                    "Answer": "stomach"
+                  },
+                  {
+                    "Title": "The _____ is present inside our head.",
+                    "Header": "Fill in the blanks.(brain nose chest stomach 206)",
+                    "Option": "",
+                    "Answer": "brain"
+                  },
+                  {
+                    "Title": "The heart is inside the _____.",
+                    "Header": "Fill in the blanks.(brain nose chest stomach 206)",
+                    "Option": "",
+                    "Answer": "chest"
+                  },
+                  {
+                    "Title": "We have _____bones and 600 muscles in our body.",
+                    "Header": "Fill in the blanks.(brain nose chest stomach 206)",
+                    "Option": "",
+                    "Answer": "206"
+                  }
+                ]
+              },
+              {
+                "type": "True or False",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "The skin covers the bones and muscles.",
+                    "Header": "Write True and False for the statements given below.",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "The middle part of our body is known as the abdomen.",
+                    "Header": "Write True and False for the statements given below.",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "The arms and eyes together are known as limbs.",
+                    "Header": "Write True and False for the statements given below.",
+                    "Option": "",
+                    "Answer": "F"
+                  },
+                  {
+                    "Title": "We can run, walk, dance, play or kick with our legs.",
+                    "Header": "Write True and False for the statements given below.",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "Our bones and muscles work together to make us move, run and play.",
+                    "Header": "Write True and False for the statements given below.",
+                    "Option": "",
+                    "Answer": "T"
+                  }
+                ]
+              },
+              {
+                "type": "Miscellaneous",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "SEEING",
+                    "Header": "Match the following.",
+                    "Option": "",
+                    "Answer": "Not Available"
+                  },
+                  {
+                    "Title": "HEARING",
+                    "Header": "Match the following.",
+                    "Option": "",
+                    "Answer": "Not Available"
+                  },
+                  {
+                    "Title": "TASTE",
+                    "Header": "Match the following.",
+                    "Option": "",
+                    "Answer": "Not Available"
+                  },
+                  {
+                    "Title": "TOUCH",
+                    "Header": "Match the following.",
+                    "Option": "",
+                    "Answer": "Not Available"
+                  },
+                  {
+                    "Title": "SMELL",
+                    "Header": "Match the following.",
+                    "Option": "",
+                    "Answer": "Not Available"
+                  }
+                ]
+              },
+              {
+                "type": "\tShort answer type questions\t",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "How does our neck help us?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Our neck divides the head from the trunk and supports the weight of the head."
+                  },
+                  {
+                    "Title": "How does our heart help us?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Our heart pumps the blood to all the parts of our body."
+                  },
+                  {
+                    "Title": "What is the function of our stomach?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Our Stomach digest the food that we eat."
+                  },
+                  {
+                    "Title": "Name a few things that our hands help us to do.",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Our hands helps us to write, carry, touch, pull or push things."
+                  },
+                  {
+                    "Title": "How does our brain help us?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Our brain controls all the activity of our body like thinking, learning and remembering."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Chapter_name": "Ch-3. Food We Eat",
+            "Questions_type": [
+              {
+                "type": "Tick the correct answers",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "Why is food important for us?",
+                    "Header": "Tick (\u2713) the correct answer.",
+                    "Option": "A) a) It provides us energy. | B) b) It protects us from diseases. | C) c) It helps us to grow. | D) d) All the above",
+                    "Answer": "d) All the above"
+                  },
+                  {
+                    "Title": "At what time do we usually take lunch?",
+                    "Header": "Tick (\u2713) the correct answer.",
+                    "Option": "A) a) In the morning | B) b) At noon | C) c) At night | D) d) In the evening",
+                    "Answer": "b) At noon"
+                  },
+                  {
+                    "Title": "We should avoid eating __________.",
+                    "Header": "Tick (\u2713) the correct answer.",
+                    "Option": "A) a) vegetables | B) b) junk food | C) c) fruits | D) d) pulses",
+                    "Answer": "b) junk food"
+                  },
+                  {
+                    "Title": "A meal that includes the right amount of body-building foods, energy-giving foods and protective foods is known as _______________.",
+                    "Header": "Tick (\u2713) the correct answer.",
+                    "Option": "A) a) Raw food | B) b) Balanced diet | C) c) Junk food | D) d) Unhealthy food",
+                    "Answer": "b) Balanced diet"
+                  },
+                  {
+                    "Title": "Which one of the following food items is not obtained from animals?",
+                    "Header": "Tick (\u2713) the correct answer.",
+                    "Option": "A) a) Meat | B) b) Honey | C) c) Grains | D) d) Milk",
+                    "Answer": "c) Grains"
+                  }
+                ]
+              },
+              {
+                "type": "Miscellaneous",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch2_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Look at the images given below and tick (\uf0fc) the food items that are good for our health:",
+                    "Option": "",
+                    "Answer": "Not Available"
+                  }
+                ]
+              },
+              {
+                "type": "\tShort answer type questions\t",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "Why do we need food?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "We need food because it provides us energy to do work and helps us to grow and stay healthy."
+                  },
+                  {
+                    "Title": "Why is water important for us?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Water is important for us to stay alive and remove waste from our body."
+                  },
+                  {
+                    "Title": "What is a balanced diet?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "A balanced diet is one which contains the right amount of food components from all the food groups."
+                  },
+                  {
+                    "Title": "Write any two healthy eating habits.",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Two healthy eating habits are: (a) Eat food at proper times. (b) Avoid over-eating."
+                  },
+                  {
+                    "Title": "Why should we avoid eating junk food?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "We should avoid eating junk food because it does not contain the right amount of nutrients and may make us sick or increase our weight."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Chapter_name": "Ch-4. Our Clothes",
+            "Questions_type": [
+              {
+                "type": "Tick the correct answers",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "Cotton, wool and silk are types of ________.",
+                    "Header": "Tick (\u2713) the correct answer.",
+                    "Option": "A) a. states | B) b. fibres | C) c. vegetables | D) d. animals",
+                    "Answer": "b. fibres"
+                  },
+                  {
+                    "Title": "We wear _______________ while going to school.",
+                    "Header": "Tick (\u2713) the correct answer.",
+                    "Option": "A) a. party dress | B) b. raincoat | C) c. night suit | D) d. uniform",
+                    "Answer": "d. uniform"
+                  },
+                  {
+                    "Title": "To keep ourselves dry in the rain, we wear _______.",
+                    "Header": "Tick (\u2713) the correct answer.",
+                    "Option": "A) a. cotton clothes | B) b. silk clothes | C) c. raincoat | D) d. woollen clothes",
+                    "Answer": "c. raincoat"
+                  },
+                  {
+                    "Title": "The traditional dress worn by many Indian women is ________.",
+                    "Header": "Tick (\u2713) the correct answer.",
+                    "Option": "A) a. saree | B) b. kurta | C) c. sweater | D) d. shirt",
+                    "Answer": "a. saree"
+                  },
+                  {
+                    "Title": "___________ and _________ are made from jute fibre.",
+                    "Header": "Tick (\u2713) the correct answer.",
+                    "Option": "A) a. Shirts, pants | B) b. Ropes, bags | C) c. Kurtas, sarees | D) d. Raincoat, gloves",
+                    "Answer": "b. Ropes, bags"
+                  }
+                ]
+              },
+              {
+                "type": "True or False",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "The early man used the skin of dead animals and leaves to cover his body.",
+                    "Header": "Write True and False for the statements given below.",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "Cotton clothes keep us warm.",
+                    "Header": "Write True and False for the statements given below.",
+                    "Option": "",
+                    "Answer": "F"
+                  },
+                  {
+                    "Title": "Woollen clothes are made up of wool which is obtained from cows.",
+                    "Header": "Write True and False for the statements given below.",
+                    "Option": "",
+                    "Answer": "F"
+                  },
+                  {
+                    "Title": "Uniform is a special dress which some people wear to work.",
+                    "Header": "Write True and False for the statements given below.",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "A nurse does not wear a uniform.",
+                    "Header": "Write True and False for the statements given below.",
+                    "Option": "",
+                    "Answer": "F"
+                  }
+                ]
+              },
+              {
+                "type": "Miscellaneous",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch3_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Write the first letter of the names of these pictures. You will get the names of some things we wear.",
+                    "Option": "",
+                    "Answer": "S W E A T E R C A P"
+                  }
+                ]
+              },
+              {
+                "type": "\tShort answer type questions\t",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "Why do we wear clothes?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "We wear clothes to protect ourselves from heat, dust, rain, cold and insect bites."
+                  },
+                  {
+                    "Title": "In which season do we wear cotton clothes? Why?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "We generally wear cotton clothes during the summer season because it absorb sweat and keep us cool."
+                  },
+                  {
+                    "Title": "What is wool used for?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Wool is used for making coats, sweaters, socks, caps, scarves, baby outfits and so on."
+                  },
+                  {
+                    "Title": "What is uniform?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Uniform are special kind of clothes worn by people who do different types of work."
+                  },
+                  {
+                    "Title": "List some points by which we can take care of clothes.",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Taking care of clothes: (a) Always wear well-stitched, clean and ironed clothes. (b) Do not touch the clothes with dirty hands. (c) Wash the clothes regularly. (d) Dry the clothes under the sunlight. (e) Keep naphthalene balls with the clothes to store them."
+                  }
+                ]
+              },
+              {
+                "type": "Fill in the blanks",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "_____<br><img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch3_que_b1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Write the names of these clothes given below.",
+                    "Option": "",
+                    "Answer": "SWEATER"
+                  },
+                  {
+                    "Title": "_____<br><img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch3_que_b2.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Write the names of these clothes given below.",
+                    "Option": "",
+                    "Answer": "FROCK"
+                  },
+                  {
+                    "Title": "_____<br><img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch3_que_b3.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Write the names of these clothes given below.",
+                    "Option": "",
+                    "Answer": "GLOVES"
+                  },
+                  {
+                    "Title": "_____<br><img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch3_que_b4.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Write the names of these clothes given below.",
+                    "Option": "",
+                    "Answer": "JACKET"
+                  },
+                  {
+                    "Title": "_____<br><img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch3_que_b5.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Write the names of these clothes given below.",
+                    "Option": "",
+                    "Answer": "SCARF"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Chapter_name": "Ch-5. Our Family",
+            "Questions_type": [
+              {
+                "type": "Tick the correct answers",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "A joint family has ______ members.",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. few | B) b. many | C) c. no | D) d. one",
+                    "Answer": "b. many"
+                  },
+                  {
+                    "Title": "Which of the following is not a family member?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Granddaughter | B) b. Family doctor | C) c. Children | D) d. Uncle",
+                    "Answer": "b. Family doctor"
+                  },
+                  {
+                    "Title": "Hasan mother\u2019s parents are Hasan\u2019s __________.",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. nephews | B) b. grandparents | C) c. uncles | D) d. daughters",
+                    "Answer": "b. grandparents"
+                  },
+                  {
+                    "Title": "What does a family teach us?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. The family teaches us the importance of sharing and getting along. | B) b. Families teach us to be responsible and helpful. | C) c. In case of trouble, the family is there to assist. | D) d. All of the above.",
+                    "Answer": "d. All of the above."
+                  },
+                  {
+                    "Title": "Jenny is the sister of Rose and the mother of Rob. What will Rob call Rose?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. grandmother | B) b. aunt | C) c. sister | D) d. niece",
+                    "Answer": "b. aunt"
+                  }
+                ]
+              },
+              {
+                "type": "Fill in the blanks",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "G A R D N A P E N T R S _____",
+                    "Header": "Unscramble the words to find out the name of the family members.",
+                    "Option": "",
+                    "Answer": "GRANDPARENTS"
+                  },
+                  {
+                    "Title": "R A P N T E S _____",
+                    "Header": "Unscramble the words to find out the name of the family members.",
+                    "Option": "",
+                    "Answer": "BROTHER"
+                  },
+                  {
+                    "Title": "B O T R H E R _____",
+                    "Header": "Unscramble the words to find out the name of the family members.",
+                    "Option": "",
+                    "Answer": "COUSIN"
+                  },
+                  {
+                    "Title": "N U C L E _____",
+                    "Header": "Unscramble the words to find out the name of the family members.",
+                    "Option": "",
+                    "Answer": "PARENTS"
+                  },
+                  {
+                    "Title": "O U I N C S _____",
+                    "Header": "Unscramble the words to find out the name of the family members.",
+                    "Option": "",
+                    "Answer": "UNCLE"
+                  }
+                ]
+              },
+              {
+                "type": "True or False",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "Parents and children together make a family.",
+                    "Header": "Write True and False for the statements given below.",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "In a nuclear family, there are many members.",
+                    "Header": "Write True and False for the statements given below.",
+                    "Option": "",
+                    "Answer": "F"
+                  },
+                  {
+                    "Title": "We learn the value of sharing and respecting others from our families.",
+                    "Header": "Write True and False for the statements given below.",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "Cousins are the children of uncles and aunts.",
+                    "Header": "Write True and False for the statements given below.",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "Father\u2019s sister is your uncle.",
+                    "Header": "Write True and False for the statements given below.",
+                    "Option": "",
+                    "Answer": "F"
+                  }
+                ]
+              },
+              {
+                "type": "\tShort answer type questions\t",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "Cousin",
+                    "Header": "Define the following:",
+                    "Option": "",
+                    "Answer": "Cousin: The cousin is the child of our uncle or aunt."
+                  },
+                  {
+                    "Title": "Niece",
+                    "Header": "Define the following:",
+                    "Option": "",
+                    "Answer": "Nice: The niece is the daughter of our siblings."
+                  },
+                  {
+                    "Title": "Nephew",
+                    "Header": "Define the following:",
+                    "Option": "",
+                    "Answer": "Nephew: The nephew is the son of our siblings."
+                  },
+                  {
+                    "Title": "Aunt",
+                    "Header": "Define the following:",
+                    "Option": "",
+                    "Answer": "Aunt: The aunt is the sister of our mother/father or the wife of our uncle."
+                  },
+                  {
+                    "Title": "How is a nuclear family different from a joint family?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Nuclear Family-  Nuclear family is a small family. It comprises of parents and their children. Joint Family- Joint family is a large family. It comprises of grandparents, parents, children, uncles, aunts, cousins and other relatives."
+                  },
+                  {
+                    "Title": "What is a surname?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "A person's name has two parts-the first part is his name and the last part is his surname."
+                  },
+                  {
+                    "Title": "What is a family tree?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "A family tree represents generations of families and how they are related over time."
+                  },
+                  {
+                    "Title": "What are family values? Write a few values that we learn from our families.",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Family values are those that we get from our parents in the form of love, care, honesty, trust and soon. We learn many values from our families. Some of them are: (a) Importance of sharing things and getting along with others. (b) Being responsible and helpful. (c) Treating others with kindness. (d) Helping those in need."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Chapter_name": "Ch-6. House We Live In",
+            "Questions_type": [
+              {
+                "type": "Tick the correct answers",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "Which of the following is a pucca house?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Bungalow | B) b. Igloo | C) c. Hut | D) d. Tent",
+                    "Answer": "a. Bungalow"
+                  },
+                  {
+                    "Title": "A pucca house is mainly made up of ________, _________ and ________.",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. bamboo, mud, leaves | B) b. cement, bricks, steel | C) c. steel, mud, leaves | D) d. mud, straw, leaves",
+                    "Answer": "b. cement, bricks, steel"
+                  },
+                  {
+                    "Title": "In which of these regions, houses with sloping roofs are mostly found?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Hills | B) b. Plains | C) c. Coastal | D) d. All of these",
+                    "Answer": "a. Hills"
+                  },
+                  {
+                    "Title": "Which of these houses are mostly found in villages?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Bungalows | B) b. Houseboats | C) c. Huts | D) d. Tents",
+                    "Answer": "c. Huts"
+                  },
+                  {
+                    "Title": "Which of the following describes a houseboat?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. These houses can be carried from one place to another. | B) b. Places that are close to a water source or receive heavy rainfall have such houses. | C) c. These houses float on water. | D) d. These houses are found in places where the climate is extremely cold.",
+                    "Answer": "c. These houses float on water."
+                  }
+                ]
+              },
+              {
+                "type": "Fill in the blanks",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "A house made of mud and straw is called a _____ house.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "kutcha"
+                  },
+                  {
+                    "Title": "_____  houses are found in areas where there is heavy rainfall.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "Stilt"
+                  },
+                  {
+                    "Title": "_____  are tall buildings with many houses on a floor.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "Apartments"
+                  },
+                  {
+                    "Title": "A good house should have _____  to let natural light inside.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "windows"
+                  },
+                  {
+                    "Title": "_____  are found in Dal Lake in Kashmir.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "Houseboats"
+                  }
+                ]
+              },
+              {
+                "type": "Match the following",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch6_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Match the right material to each house.",
+                    "Option": "",
+                    "Answer": "<img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch6_ans_a1.jpeg\" alt=\"Answer Image\" style=\"max-width:150px;\" />"
+                  },
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch6_que_a2.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Match the right material to each house.",
+                    "Option": "",
+                    "Answer": "<img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch6_ans_a2.jpeg\" alt=\"Answer Image\" style=\"max-width:150px;\" />"
+                  },
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch6_que_a3.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Match the right material to each house.",
+                    "Option": "",
+                    "Answer": "<img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch6_ans_a3.jpeg\" alt=\"Answer Image\" style=\"max-width:150px;\" />"
+                  },
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch6_que_a4.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Match the right material to each house.",
+                    "Option": "",
+                    "Answer": "<img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch6_ans_a4.jpeg\" alt=\"Answer Image\" style=\"max-width:150px;\" />"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Chapter_name": "Ch-7. Safety Rules",
+            "Questions_type": [
+              {
+                "type": "Tick the correct answers",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "Which of the following is a safety rule to be followed while travelling?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. When the bus driver is driving the vehicle, do not disturb him. | B) b. Make sure, you go to the swimming pool with an adult. Do not go alone. | C) c. Avoid igniting the stoves yourself while in the kitchen. | D) d. Helmet and knee pads should be worn while skating and cycling.",
+                    "Answer": "a. When the bus driver is driving the vehicle, do not disturb him."
+                  },
+                  {
+                    "Title": "Which of the following is a safety rule?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Don\u2019t stand on chair or table. | B) b. Don\u2019t talk to strangers or go anywhere with them. | C) c. When going to the playground, wear shoes or slippers. | D) d. All of these",
+                    "Answer": "d. All of these"
+                  },
+                  {
+                    "Title": "Which of the following is a safety rule to be followed in the playground?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Do not get on or off a moving bus. | B) b. Keep your hands dry when handling the electric switch. | C) c. Don\u2019t push other people on a swing. | D) d. It is not a good idea to run on the roof or staircase.",
+                    "Answer": "a. Do not get on or off a moving bus. b. Keep your hands dry when handling the electric switch. c. Don\u2019t push other people on a swing. d. It is not a good idea to run on the roof or staircase."
+                  },
+                  {
+                    "Title": "Which of these actions is not a safety rule?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Always walk on the footpath. | B) b. Put your arm or head out of the window of a moving vehicle. | C) c. Wash your hands before and after eating food. | D) d. Do not play with match sticks.",
+                    "Answer": "c. Wash your hands before and after eating food."
+                  },
+                  {
+                    "Title": "Which of the following is a good touch?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Touching you in a way that you do not like. | B) b. A hug from your mummy. | C) c. Someone pinching you. | D) d. Someone hitting you.",
+                    "Answer": "b. A hug from your mummy."
+                  }
+                ]
+              },
+              {
+                "type": "Match the following",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "Cross the road",
+                    "Header": "Match the following.",
+                    "Option": "",
+                    "Answer": "At zebra crossing"
+                  },
+                  {
+                    "Title": "Do not run",
+                    "Header": "Match the following.",
+                    "Option": "",
+                    "Answer": "On the road"
+                  },
+                  {
+                    "Title": "Follow rules",
+                    "Header": "Match the following.",
+                    "Option": "",
+                    "Answer": "Playing the game"
+                  },
+                  {
+                    "Title": "Sharp objects",
+                    "Header": "Match the following.",
+                    "Option": "",
+                    "Answer": "Knives, pins and blades"
+                  },
+                  {
+                    "Title": "Do not stick your head or hand out",
+                    "Header": "Match the following.",
+                    "Option": "",
+                    "Answer": "Moving vehicle"
+                  }
+                ]
+              },
+              {
+                "type": "\tShort answer type questions\t",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "Why shouldn\u2019t we play with sharp objects like knives?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "We shouldn't play with sharp objects like knives because we may get hurt."
+                  },
+                  {
+                    "Title": "Where should we walk while on the road?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "We should always use the footpath for walking on the road."
+                  },
+                  {
+                    "Title": "Write three safety rules we should follow at school.",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Three safety rules we should follow at school are:  (a) We should not stand on chairs or tables. (b) We should not push anyone. (c) We should not run up and down the stairs."
+                  },
+                  {
+                    "Title": "What should you do when a stranger asks you to open the door?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "We should never open the door for strangers because they may harm us."
+                  },
+                  {
+                    "Title": "What is a bad touch?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "When someone touches us in a way that makes us feel sad, uncomfortable, confused, unsafe or scared, it is called bad touch."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Chapter_name": "Ch-8. Celebration ",
+            "Questions_type": [
+              {
+                "type": "Tick the correct answers",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "In which of these festivals do people decorate their house with diyas, candles and make rangolis?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Holi | B) b. Diwali | C) c. Bihu | D) d. Pongal",
+                    "Answer": "b. Diwali"
+                  },
+                  {
+                    "Title": "Who among the following celebrate Baisakhi?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Muslims | B) b. Christians | C) c. Hindu | D) d. Sikhs",
+                    "Answer": "d. Sikhs"
+                  },
+                  {
+                    "Title": "Which of these festivals is celebrated to mark the birthday of Jesus Christ?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Durga Puja | B) b. Onam | C) c. Christmas | D) d. Gurpurab",
+                    "Answer": "c. Christmas"
+                  },
+                  {
+                    "Title": "Which of these festivals is celebrated on 15th August every year?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Republic Day | B) b. Raksha Bandhan | C) c. Holi | D) d. Independence Day",
+                    "Answer": "d. Independence Day"
+                  },
+                  {
+                    "Title": "Which of the following is not a national festival?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Republic Day | B) b. Pongal | C) c. Gandhi Jayanti | D) d. Independence Day",
+                    "Answer": "b. Pongal"
+                  }
+                ]
+              },
+              {
+                "type": "Fill in the blanks",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "_____ is the festival of colours.",
+                    "Header": "Fill in the blanks.(Holi Tamil Nadu Gandhi Jayanti Gurpurab ten langars)",
+                    "Option": "",
+                    "Answer": "Holi"
+                  },
+                  {
+                    "Title": "On _____ , food is served free to all at _____ .",
+                    "Header": "Fill in the blanks.(Holi Tamil Nadu Gandhi Jayanti Gurpurab ten langars)",
+                    "Option": "",
+                    "Answer": "Gurpurab, langars"
+                  },
+                  {
+                    "Title": "Pongal is celebrated in _____ .",
+                    "Header": "Fill in the blanks.(Holi Tamil Nadu Gandhi Jayanti Gurpurab ten langars)",
+                    "Option": "",
+                    "Answer": "Tamil Nadu"
+                  },
+                  {
+                    "Title": "Onam is celebrated for a period of _____ days.",
+                    "Header": "Fill in the blanks.(Holi Tamil Nadu Gandhi Jayanti Gurpurab ten langars)",
+                    "Option": "",
+                    "Answer": "10"
+                  },
+                  {
+                    "Title": "We celebrate three national festivals, that include Republic Day, Independence Day and _____ .",
+                    "Header": "Fill in the blanks.(Holi Tamil Nadu Gandhi Jayanti Gurpurab ten langars)",
+                    "Option": "",
+                    "Answer": "Gandhi Jayanti"
+                  }
+                ]
+              },
+              {
+                "type": "Miscellaneous",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "Baisakhi<br><img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch8_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Word Search.",
+                    "Option": "",
+                    "Answer": "Not Available"
+                  },
+                  {
+                    "Title": "Raksha Bandhan<br><img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch8_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Word Search.",
+                    "Option": "",
+                    "Answer": "Not Available"
+                  },
+                  {
+                    "Title": "Janmashtami<br><img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch8_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Word Search.",
+                    "Option": "",
+                    "Answer": "Not Available"
+                  },
+                  {
+                    "Title": "Dussehra<br><img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch8_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Word Search.",
+                    "Option": "",
+                    "Answer": "Not Available"
+                  },
+                  {
+                    "Title": "Diwali<br><img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch8_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Word Search.",
+                    "Option": "",
+                    "Answer": "Not Available"
+                  },
+                  {
+                    "Title": "Holi<br><img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch8_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Word Search.",
+                    "Option": "",
+                    "Answer": "Not Available"
+                  },
+                  {
+                    "Title": "Lohri<br><img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch8_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Word Search.",
+                    "Option": "",
+                    "Answer": "Not Available"
+                  },
+                  {
+                    "Title": "Christmas<br><img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch8_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Word Search.",
+                    "Option": "",
+                    "Answer": "Not Available"
+                  },
+                  {
+                    "Title": "Eid<br><img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch8_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Word Search.",
+                    "Option": "",
+                    "Answer": "Not Available"
+                  }
+                ]
+              },
+              {
+                "type": "\tShort answer type questions\t",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "What is Republic Day and how it is celebrated?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Republic Day is our national festival celebrated on 26th January every year. People gather to watch the grand parade and cultural programme organised in New Delhi. Children give performance and the parade ends with flypast by the Air Force and showering of flowers on the crowd at the India Gate."
+                  },
+                  {
+                    "Title": "How do people celebrate Eid?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "On Eid, people wear new clothes and offer prayers at mosques. Children receive special gifts called Eidi, and eat seviyan on this day."
+                  },
+                  {
+                    "Title": "In which state do people celebrate Onam?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "People celebrate Onam in Kerala."
+                  },
+                  {
+                    "Title": "How and where do people celebrate Pongal?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "People celebrate Pongal in Tamil Nadu. It is celebrated for three days in January month. A special dish called Pongal is prepared on this day."
+                  },
+                  {
+                    "Title": "When is your birthday? How do you celebrate it?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Students may do themselves."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Chapter_name": "Ch-9. My Neighbourhood",
+            "Questions_type": [
+              {
+                "type": "Tick the correct answers",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "We go to the _________ to get fresh air and to do exercise.",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. post office | B) b. park | C) c. supermarket | D) d. zoo",
+                    "Answer": "b. park"
+                  },
+                  {
+                    "Title": "From which of these places do we board trains?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Airport | B) b. Library | C) c. Railway station | D) d. College",
+                    "Answer": "c. Railway station"
+                  },
+                  {
+                    "Title": "Where do we go to study?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. School | B) b. Zoo | C) c. Cinema hall | D) d. Supermarket",
+                    "Answer": "a. School"
+                  },
+                  {
+                    "Title": "Where do we go to buy various household items?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Bus stop | B) b. Supermarket | C) c. Church | D) d. College",
+                    "Answer": "b. Supermarket"
+                  },
+                  {
+                    "Title": "Which of the following statements is incorrect?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Children learn good manners and good habits at school. | B) b. We stay and eat in a restaurant when we go out. | C) c. There are many types of books available in a library. | D) d. A zoo is a place for recreation.",
+                    "Answer": "a. Children learn good manners and good habits at school. c. There are many types of books available in a library. d. A zoo is a place for recreation. "
+                  }
+                ]
+              },
+              {
+                "type": "Fill in the blanks",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "A _____ is a place where we can buy food and other items of daily use.",
+                    "Header": "Fill in the blanks. (pharmacy College milk booth stationery grocery store)",
+                    "Option": "",
+                    "Answer": "grocery store"
+                  },
+                  {
+                    "Title": "A _____ is a place where we can purchase medicines.",
+                    "Header": "Fill in the blanks. (pharmacy College milk booth stationery grocery store)",
+                    "Option": "",
+                    "Answer": "pharmacy"
+                  },
+                  {
+                    "Title": "A _____ store sells pencils, pens, erasers, etc.",
+                    "Header": "Fill in the blanks. (pharmacy College milk booth stationery grocery store)",
+                    "Option": "",
+                    "Answer": "stationery"
+                  },
+                  {
+                    "Title": "A _____ is a place where we can buy milk and ice cream.",
+                    "Header": "Fill in the blanks. (pharmacy College milk booth stationery grocery store)",
+                    "Option": "",
+                    "Answer": "milk booth"
+                  },
+                  {
+                    "Title": "_____ is an institution of higher learning.",
+                    "Header": "Fill in the blanks. (pharmacy College milk booth stationery grocery store)",
+                    "Option": "",
+                    "Answer": "College"
+                  }
+                ]
+              },
+              {
+                "type": "Match the following",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch9_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Match the places with their correct names.",
+                    "Option": "",
+                    "Answer": "Library"
+                  },
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch9_que_a2.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Match the places with their correct names.",
+                    "Option": "",
+                    "Answer": "Restaurant"
+                  },
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch9_que_a3.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Match the places with their correct names.",
+                    "Option": "",
+                    "Answer": "School"
+                  },
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch9_que_a4.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Match the places with their correct names.",
+                    "Option": "",
+                    "Answer": "Mosque"
+                  },
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch9_que_a5.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Match the places with their correct names.",
+                    "Option": "",
+                    "Answer": "Bus Stop"
+                  },
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch9_que_a6.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Match the places with their correct names.",
+                    "Option": "",
+                    "Answer": "Supermarket"
+                  },
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch9_que_a7.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Match the places with their correct names.",
+                    "Option": "",
+                    "Answer": "Zoo"
+                  },
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch9_que_a8.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Match the places with their correct names.",
+                    "Option": "",
+                    "Answer": "Railway Station"
+                  },
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch9_que_a9.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Match the places with their correct names.",
+                    "Option": "",
+                    "Answer": "Hotel"
+                  },
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch9_que_a10.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Match the places with their correct names.",
+                    "Option": "",
+                    "Answer": "Gurudwara"
+                  }
+                ]
+              },
+              {
+                "type": "\tShort answer type questions\t",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "Write the names of any five important places in your neighbourhood.",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Market, hospital, bank, police station and hotel are five important places in my neighbourhood."
+                  },
+                  {
+                    "Title": "Why do we need a market?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "We need a market to buy different things from different shops."
+                  },
+                  {
+                    "Title": "What are recreational activities?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Activities that people do for enjoyment in their free time are called recreational activities. Examples\u2013singing, cooking, drawing and playing."
+                  },
+                  {
+                    "Title": "Zoo",
+                    "Header": "Define the following:",
+                    "Option": "",
+                    "Answer": "A zoo is a place where wild animals are kept."
+                  },
+                  {
+                    "Title": "College",
+                    "Header": "Define the following:",
+                    "Option": "",
+                    "Answer": "It is an institution of higher learning."
+                  },
+                  {
+                    "Title": "Hotel",
+                    "Header": "Define the following:",
+                    "Option": "",
+                    "Answer": "Hotel provides the facility of staying along with food."
+                  },
+                  {
+                    "Title": "Restaurant",
+                    "Header": "Define the following:",
+                    "Option": "",
+                    "Answer": "Restaurant is a place where people enjoy food of different cuisines."
+                  },
+                  {
+                    "Title": "Supermarket",
+                    "Header": "Define the following:",
+                    "Option": "",
+                    "Answer": "A supermarket is a large store that sells food and various household items."
+                  },
+                  {
+                    "Title": "What is the importance of bus stop and railway station?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Importance of bus stop: Bus stop is a place from where people can access bus services to travel from one place to another. Importance of railway station: A railway station is the place where we find trains to different destinations along with their schedule."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Chapter_name": "Ch-10. Occupations",
+            "Questions_type": [
+              {
+                "type": "Tick the correct answers",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "Which of the following people come to your house every day?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Mechanic | B) b. Postman | C) c. House help | D) d. Baker",
+                    "Answer": "c. House help"
+                  },
+                  {
+                    "Title": "Sona wants to eat a cake. Which of the following persons will make it for her?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Teacher | B) b. Baker | C) c. Tailor | D) d. Singer",
+                    "Answer": "b. Baker"
+                  },
+                  {
+                    "Title": "Who among the following construct a building?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Chemist | B) b. Engineer | C) c. Mason | D) d. Architect",
+                    "Answer": "c. Mason"
+                  },
+                  {
+                    "Title": "Who among the following checks electric wires at home?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Plumber | B) b. Electrician | C) c. Blacksmith | D) d. Tailor",
+                    "Answer": "b. Electrician"
+                  },
+                  {
+                    "Title": "Who among the following makes iron tools and equipment for us?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Blacksmith | B) b. Painter | C) c. Architect | D) d. Farmer",
+                    "Answer": "a. Blacksmith"
+                  }
+                ]
+              },
+              {
+                "type": "Fill in the blanks",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "_____ prepares food in a restaurant.",
+                    "Header": "Fill in the blanks . (architect blacksmith Chef plumber Waiter)",
+                    "Option": "",
+                    "Answer": "Chef"
+                  },
+                  {
+                    "Title": "_____ takes our order in a restaurant or cafe.",
+                    "Header": "Fill in the blanks . (architect blacksmith Chef plumber Waiter)",
+                    "Option": "",
+                    "Answer": "Waiter"
+                  },
+                  {
+                    "Title": "A _____ is someone who works with iron to make different items.",
+                    "Header": "Fill in the blanks . (architect blacksmith Chef plumber Waiter)",
+                    "Option": "",
+                    "Answer": "blacksmith"
+                  },
+                  {
+                    "Title": "A _____ is a person who deals with leakage in pipes and taps.",
+                    "Header": "Fill in the blanks . (architect blacksmith Chef plumber Waiter)",
+                    "Option": "",
+                    "Answer": "plumber"
+                  },
+                  {
+                    "Title": "An _____  designs buildings or apartments.",
+                    "Header": "Fill in the blanks . (architect blacksmith Chef plumber Waiter)",
+                    "Option": "",
+                    "Answer": "architect"
+                  }
+                ]
+              },
+              {
+                "type": "\tShort answer type questions\t",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "What is an occupation?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "An occupation is the work or job people do to earn money."
+                  },
+                  {
+                    "Title": "Mason",
+                    "Header": "What is the work done by the following people?",
+                    "Option": "",
+                    "Answer": "A mason makes buildings."
+                  },
+                  {
+                    "Title": "Plumber",
+                    "Header": "What is the work done by the following people?",
+                    "Option": "",
+                    "Answer": "A plumber repairs leaked pipes and taps."
+                  },
+                  {
+                    "Title": "Electrician",
+                    "Header": "What is the work done by the following people?",
+                    "Option": "",
+                    "Answer": "An electrician installs and repairs electrical appliances and lays the wiring in a building."
+                  },
+                  {
+                    "Title": "Waiter",
+                    "Header": "What is the work done by the following people?",
+                    "Option": "",
+                    "Answer": "A waiter takes our order and serves food at a restaurant or hotel."
+                  },
+                  {
+                    "Title": "Sanitation worker",
+                    "Header": "What is the work done by the following people?",
+                    "Option": "",
+                    "Answer": "A sanitation worker maintains cleanliness of the area by picking the garbage, cleaning the streets and sewage systems."
+                  },
+                  {
+                    "Title": "Differentiate between a chef and a baker.",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "A chef is someone who prepares food in a restaurant or hotel, whereas a baker is a person who bakes bread, biscuits and cakes."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Chapter_name": "Ch-11. Our Beautiful Earth",
+            "Questions_type": [
+              {
+                "type": "Tick the correct answers",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "A ____________ is an area between two mountains or hills.",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. valley | B) b. sand | C) c. plain | D) d. oceans",
+                    "Answer": "a. valley"
+                  },
+                  {
+                    "Title": "A large part of the earth is covered with __________.",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. land | B) b. water | C) c. weather | D) d. hills",
+                    "Answer": "b. water"
+                  },
+                  {
+                    "Title": "Which of the following is the biggest water body?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. River | B) b. Lake | C) c. Ocean | D) d. Pond",
+                    "Answer": "c. Ocean"
+                  },
+                  {
+                    "Title": "Which of the following is the highest landform on the surface of the earth?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Plateau | B) b. Mountain | C) c. Hill | D) d. Valleys",
+                    "Answer": "b. Mountain"
+                  },
+                  {
+                    "Title": "This landform is lower than mountains but is higher than their surrounding areas:",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Hill | B) b. Island | C) c. Plateau | D) d. Desert",
+                    "Answer": "a. Hill"
+                  }
+                ]
+              },
+              {
+                "type": "True or False",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "An island is a piece of land completely surrounded by water.",
+                    "Header": "Write True or False for the statements given below.",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "Plains are flat highlands separated from their surrounding land by steep slopes.",
+                    "Header": "Write True or False for the statements given below.",
+                    "Option": "",
+                    "Answer": "F"
+                  },
+                  {
+                    "Title": "All rivers merge in the seas or the oceans.",
+                    "Header": "Write True or False for the statements given below.",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "The tip of a mountain is called the peak.",
+                    "Header": "Write True or False for the statements given below.",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "Earth has different landforms like plains, hills, valleys, mountains, plateaus, islands and ponds.",
+                    "Header": "Write True or False for the statements given below.",
+                    "Option": "",
+                    "Answer": "T"
+                  }
+                ]
+              },
+              {
+                "type": "\tShort answer type questions\t",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "What is Earth made up of?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "The Earth is made up of land, water and air."
+                  },
+                  {
+                    "Title": "What makes Earth a unique planet?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Presence of life on Earth makes it a unique planet."
+                  },
+                  {
+                    "Title": "Write the differences between a hill and a mountain.",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "A hill refers to a high piece of land with pleasant weather, while a mountain is a high hill with very cold climate and a peak on its tip."
+                  },
+                  {
+                    "Title": "Plateaus",
+                    "Header": "Define the following:",
+                    "Option": "",
+                    "Answer": "A plateau is a piece of land that is higher than a plain, but flat on the top."
+                  },
+                  {
+                    "Title": "Island",
+                    "Header": "Define the following:",
+                    "Option": "",
+                    "Answer": "An island is a piece of land that is surrounded by water on all sides."
+                  },
+                  {
+                    "Title": "Plains",
+                    "Header": "Define the following:",
+                    "Option": "",
+                    "Answer": "A plain is a flat piece of land surrounded by rivers."
+                  },
+                  {
+                    "Title": "Valleys",
+                    "Header": "Define the following:",
+                    "Option": "",
+                    "Answer": "Valleys are low-lying areas between hills and mountains."
+                  },
+                  {
+                    "Title": "What are water bodies? Give suitable examples.",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Water bodies are parts of the earth's surface covered with water. Oceans, seas, rivers, lakes and ponds are examples of water bodies."
+                  }
+                ]
+              },
+              {
+                "type": "Circle the following question.",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch11_que_a1.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Circle the correct name for each.",
+                    "Option": "",
+                    "Answer": "Hill"
+                  },
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch11_que_a2.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Circle the correct name for each.",
+                    "Option": "",
+                    "Answer": "Island"
+                  },
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch11_que_a3.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Circle the correct name for each.",
+                    "Option": "",
+                    "Answer": "Mountain"
+                  },
+                  {
+                    "Title": "<img src=\"./media/tl-mate/question-image/new_covenent/new_covenent_evs-2/evs_ch11_que_a4.png\" alt=\"Question Image\" style=\"max-width:150px;\" />",
+                    "Header": "Circle the correct name for each.",
+                    "Option": "",
+                    "Answer": "River"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Chapter_name": "Ch-12. The World of Plants",
+            "Questions_type": [
+              {
+                "type": "Tick the correct answers",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "Which of these plants is a shrub?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Wheat | B) b. Lemon | C) c. Tomato",
+                    "Answer": "b. Lemon"
+                  },
+                  {
+                    "Title": "Which of these is a creeper?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Paddy | B) c. Bitter gourd | C) c. Strawberry",
+                    "Answer": "c. Strawberry"
+                  },
+                  {
+                    "Title": "Which of these statements best explains climbers?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. They are small plants with soft stems. | B) b. They are small plants with hard stems and branches. | C) c. They are weak plants that cannot stand on their own and have to climb on to something for support.",
+                    "Answer": "c. They are weak plants that cannot stand on their own and have to climb on to something for support."
+                  },
+                  {
+                    "Title": "Which of these is not obtained from plants?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Paper | B) b. Medicines | C) c. Glass bottles",
+                    "Answer": "c. Glass bottles"
+                  },
+                  {
+                    "Title": "Rubber is used to make:",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Glue | B) b. Tyre | C) c. Sweater",
+                    "Answer": "b. Tyre"
+                  }
+                ]
+              },
+              {
+                "type": "True or False",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "Trees generally survive only for a few years.",
+                    "Header": "Write True or False for the statements given below.",
+                    "Option": "",
+                    "Answer": "F"
+                  },
+                  {
+                    "Title": "Plants like tulsi, neem and ginger are used for making medicines.",
+                    "Header": "Write True or False for the statements given below.",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "Wood obtained from various trees is used to make furniture.",
+                    "Header": "Write True or False for the statements given below.",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "Most of the food we eat comes from animals.",
+                    "Header": "Write True or False for the statements given below.",
+                    "Option": "",
+                    "Answer": "F"
+                  },
+                  {
+                    "Title": "Climbers are plants with weak stems that spread along the ground.",
+                    "Header": "Write True or False for the statements given below.",
+                    "Option": "",
+                    "Answer": "F"
+                  }
+                ]
+              },
+              {
+                "type": "Fill in the blanks",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "Human beings and animals depend on _____ for their survival.",
+                    "Header": "Fill in the blanks . (Herbs plants Flowers fruits trunk)",
+                    "Option": "",
+                    "Answer": "plants"
+                  },
+                  {
+                    "Title": "Trees are tall and strong plants with hard and thick stem are called _____ .",
+                    "Header": "Fill in the blanks . (Herbs plants Flowers fruits trunk)",
+                    "Option": "",
+                    "Answer": "trunk"
+                  },
+                  {
+                    "Title": "_____  are small plants that have soft green stems.",
+                    "Header": "Fill in the blanks . (Herbs plants Flowers fruits trunk)",
+                    "Option": "",
+                    "Answer": "Herbs"
+                  },
+                  {
+                    "Title": "_____ like rose, jasmine and lavender are used to make perfumes.",
+                    "Header": "Fill in the blanks . (Herbs plants Flowers fruits trunk)",
+                    "Option": "",
+                    "Answer": "Flowers"
+                  },
+                  {
+                    "Title": "We obtain _____  from many plants.",
+                    "Header": "Fill in the blanks . (Herbs plants Flowers fruits trunk)",
+                    "Option": "",
+                    "Answer": "fruits"
+                  }
+                ]
+              },
+              {
+                "type": "\tShort answer type questions\t",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "Trees",
+                    "Header": "Define the following with two examples for each:",
+                    "Option": "",
+                    "Answer": "Trees are large and tall plants with a thick, woody and hard stem. Apple and neem are two examples of trees."
+                  },
+                  {
+                    "Title": "Shrubs",
+                    "Header": "Define the following with two examples for each:",
+                    "Option": "",
+                    "Answer": "Shrubs are smaller than trees. They have bushy, hard and woody stem with many branches. Rose and jasmine are two examples of shrubs."
+                  },
+                  {
+                    "Title": "Herbs",
+                    "Header": "Define the following with two examples for each:",
+                    "Option": "",
+                    "Answer": "Herbs are very small plants They have a green, tender, soft and delicate stem. Basil and coriander are two examples of herbs."
+                  },
+                  {
+                    "Title": "Climbers",
+                    "Header": "Define the following with two examples for each:",
+                    "Option": "",
+                    "Answer": "Climbers have weak stems. They cannot stand erect on their own and they need support to climb. Jasmine and money plant are two examples of climbers."
+                  },
+                  {
+                    "Title": "Creepers",
+                    "Header": "Define the following with two examples for each:",
+                    "Option": "",
+                    "Answer": "Creepers are plants having weak stems that spread along the ground. Watermelon and strawberry are two examples of creepers."
+                  },
+                  {
+                    "Title": "What are the characteristics of shrubs?",
+                    "Header": "Answer these questions.",
+                    "Option": "",
+                    "Answer": "(a) These are taller than herbs, but shorter than trees. (b) They have bushy, hard and woody stem with many branches. (c) They are flexible."
+                  },
+                  {
+                    "Title": "How are plants useful to us?",
+                    "Header": "Answer these questions.",
+                    "Option": "",
+                    "Answer": "Plants are useful for us as they provide food, fibres, wood, paper, rubber, oil, medicines, perfumes, etc."
+                  },
+                  {
+                    "Title": "What kind of plants are cotton and jute?",
+                    "Header": "Answer these questions.",
+                    "Option": "",
+                    "Answer": "Cotton and jute are fibre plants."
+                  },
+                  {
+                    "Title": "What kind of plants are tulsi, mint, neem and brahmi?",
+                    "Header": "Answer these questions.",
+                    "Option": "",
+                    "Answer": "Tulsi, mint, neem and brahmi are medicinal plants."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Chapter_name": "Ch-13. Animal Kingdom",
+            "Questions_type": [
+              {
+                "type": "Tick the correct answers",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "Which of these is a domestic animal?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Tiger | B) b. Wolf | C) c. Bear | D) d. Goat",
+                    "Answer": "d. Goat"
+                  },
+                  {
+                    "Title": "Which of these animals is used for carrying the load?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Dog | B) b. Hippopotamus | C) c. Donkey | D) d. Monkey",
+                    "Answer": "c. Donkey"
+                  },
+                  {
+                    "Title": "What is the young one of a donkey called?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Fawn | B) b. foal | C) c. lamb | D) d. calf",
+                    "Answer": "b. foal"
+                  },
+                  {
+                    "Title": "What is the name of a baby sheep?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Chick | B) b. Kitten | C) c. Joey | D) d. Lamb",
+                    "Answer": "d. Lamb"
+                  },
+                  {
+                    "Title": "Which of the following foods that we eat does not come from animals?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Milk | B) b. Honey | C) c. Vegetables | D) d. Meat",
+                    "Answer": "c. Vegetables"
+                  }
+                ]
+              },
+              {
+                "type": "Match the following",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "Buffalo",
+                    "Header": "Match the following.",
+                    "Option": "",
+                    "Answer": "Provides milk"
+                  },
+                  {
+                    "Title": "Dog",
+                    "Header": "Match the following.",
+                    "Option": "",
+                    "Answer": "Puppy"
+                  },
+                  {
+                    "Title": "Silkworm",
+                    "Header": "Match the following.",
+                    "Option": "",
+                    "Answer": "Silk"
+                  },
+                  {
+                    "Title": "Horse",
+                    "Header": "Match the following.",
+                    "Option": "",
+                    "Answer": "Animal that is kept on the farm to carry load"
+                  },
+                  {
+                    "Title": "Rabbit",
+                    "Header": "Match the following.",
+                    "Option": "",
+                    "Answer": "The animal that is kept as a pet"
+                  }
+                ]
+              },
+              {
+                "type": "Fill in the blanks",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "The young one of a _____ is called a chick.",
+                    "Header": "Fill in the blanks. (wool hen dogs Donkeys eggs)",
+                    "Option": "",
+                    "Answer": "hen"
+                  },
+                  {
+                    "Title": "Birds like hens, geese and ducks provide us _____ .",
+                    "Header": "Fill in the blanks. (wool hen dogs Donkeys eggs)",
+                    "Option": "",
+                    "Answer": "eggs"
+                  },
+                  {
+                    "Title": "We obtain _____ from sheep.",
+                    "Header": "Fill in the blanks. (wool hen dogs Donkeys eggs)",
+                    "Option": "",
+                    "Answer": "wool"
+                  },
+                  {
+                    "Title": "Pets like _____ guard our houses.",
+                    "Header": "Fill in the blanks. (wool hen dogs Donkeys eggs)",
+                    "Option": "",
+                    "Answer": "dogs"
+                  },
+                  {
+                    "Title": "_____ are used to carry heavy loads.",
+                    "Header": "Fill in the blanks. (wool hen dogs Donkeys eggs)",
+                    "Option": "",
+                    "Answer": "Donkeys"
+                  }
+                ]
+              },
+              {
+                "type": "\tShort answer type questions\t",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "What are wild animals?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Wild animals are fierce and dangerous animals. They live in the forest. Ex-Lion, Bear etc."
+                  },
+                  {
+                    "Title": "What are domestic animals?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Domestic animals are animals that depend on humans for food, shelter, water and general care. Ex-Horse, cow etc."
+                  },
+                  {
+                    "Title": "Differentiate between farm animals and pets.",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Farm animals- We keep these animals for meat, milk, hair or some other purpose. Example: Sheep, goat, cow etc. Pet animals- We keep these animals as companions or for pleasure. Example: Dog, cat etc."
+                  },
+                  {
+                    "Title": "Why are animals like hens, cows, bees and elephants domesticated?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Hens, cows, bees and elephants are domesticated for various purposes like. Hens provide us eggs, cows provide us milk, bees provide us honey and elephants carry heavy loads for us."
+                  },
+                  {
+                    "Title": "What steps should be followed to take care of pets?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Steps that should be followed to take care of pets are: (a) Pets should be provided nutritious diet. (b) They should be given clean water to drink and bath. (c) Pet animals should be kept in a clean environment. (d) Qualified veterinarians should be consulted for routine check-up and treatment of ill animals."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Chapter_name": "Ch-14. Air",
+            "Questions_type": [
+              {
+                "type": "Tick the correct answers",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "Which of these is present all around us?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Chocolate | B) b. Oceans | C) c. Air | D) d. Mountains",
+                    "Answer": "c. Air"
+                  },
+                  {
+                    "Title": "Which of these does not need air to survive?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Human beings | B) b. Plants | C) c. Animals | D) d. Car",
+                    "Answer": "d. Car"
+                  },
+                  {
+                    "Title": "Which of the following is not a component of air?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Dust | B) b. Smoke | C) c. Breeze | D) d. Water vapour",
+                    "Answer": "c. Breeze"
+                  },
+                  {
+                    "Title": "Which of the following is a strong wind?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Air | B) b. Breeze | C) c. Storm | D) d. Cloud",
+                    "Answer": "c. Storm"
+                  },
+                  {
+                    "Title": "Plants keep the air fresh and _________.",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. clean | B) b. dirty | C) c. cold | D) d. hot",
+                    "Answer": "a. clean"
+                  }
+                ]
+              },
+              {
+                "type": "Fill in the blanks",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "_____ is used to measure wind direction.",
+                    "Header": "Fill in the blanks. (impure doors Wind vane wind Kites windows)",
+                    "Option": "",
+                    "Answer": "Wind vane"
+                  },
+                  {
+                    "Title": "_____ , birds, and aircraft fly because of air.",
+                    "Header": "Fill in the blanks. (impure doors Wind vane wind Kites windows)",
+                    "Option": "",
+                    "Answer": "Kites"
+                  },
+                  {
+                    "Title": "We can become sick by breathing _____ air.",
+                    "Header": "Fill in the blanks. (impure doors Wind vane wind Kites windows)",
+                    "Option": "",
+                    "Answer": "impure"
+                  },
+                  {
+                    "Title": "We should keep the _____ and _____ of our house open to let fresh air.",
+                    "Header": "Fill in the blanks. (impure doors Wind vane wind Kites windows)",
+                    "Option": "",
+                    "Answer": "doors, windows"
+                  },
+                  {
+                    "Title": "Windmill is operate by moving _____ .",
+                    "Header": "Fill in the blanks. (impure doors Wind vane wind Kites windows)",
+                    "Option": "",
+                    "Answer": "wind"
+                  }
+                ]
+              },
+              {
+                "type": "Match the following",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "It is present everywhere around us",
+                    "Header": "Match the following.",
+                    "Option": "",
+                    "Answer": "Air"
+                  },
+                  {
+                    "Title": "Slow and gentle wind",
+                    "Header": "Match the following.",
+                    "Option": "",
+                    "Answer": "Breeze"
+                  },
+                  {
+                    "Title": "Mixing of unwanted things with the air, such as germs, smoke and dust",
+                    "Header": "Match the following.",
+                    "Option": "",
+                    "Answer": "Impure air"
+                  },
+                  {
+                    "Title": "Moving air",
+                    "Header": "Match the following.",
+                    "Option": "",
+                    "Answer": "Wind"
+                  },
+                  {
+                    "Title": "The heat of the sun changes water into this",
+                    "Header": "Match the following.",
+                    "Option": "",
+                    "Answer": "Water vapour"
+                  }
+                ]
+              },
+              {
+                "type": "\tShort answer type questions\t",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "What does air contain?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Air is composed of different gases like oxygen, nitrogen, carbondioxide etc., water vapour, dust particles and tiny organisms."
+                  },
+                  {
+                    "Title": "Wind",
+                    "Header": "Define the following:",
+                    "Option": "",
+                    "Answer": "Moving air is called wind."
+                  },
+                  {
+                    "Title": "Breeze",
+                    "Header": "Define the following:",
+                    "Option": "",
+                    "Answer": "Light and slowly-moving air is called breeze."
+                  },
+                  {
+                    "Title": "Storm",
+                    "Header": "Define the following:",
+                    "Option": "",
+                    "Answer": "Strong and fast-moving wind is called storm."
+                  },
+                  {
+                    "Title": "What is the difference between fresh air and impure air?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Fresh Air - (1) Fresh air is pure. (2) It is healthy to breathe.(3) It makes us feel good. Impure Air-  Impure air is not clean.It is not good for health. It makes us feel bad."
+                  },
+                  {
+                    "Title": "How can we keep air fresh and pure?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "We can keep air fresh and pure by taking care of our environment and preventing pollution."
+                  },
+                  {
+                    "Title": "Write some uses of air.",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Uses of air: (a) Breathing (b) Burning or combustion (c) Hearing sounds (d) Generating electricity (e) Flying aircraft and kites"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Chapter_name": "Ch-15. Water",
+            "Questions_type": [
+              {
+                "type": "Tick the correct answers",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "__________ is the basic need of all living beings.",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Cloud | B) b. Water | C) c. Rock | D) d. Animal",
+                    "Answer": "b. Water"
+                  },
+                  {
+                    "Title": "Which of the following can be used for drinking?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Ocean water | B) b. Boiled water | C) c. Tap water | D) d. Sea water",
+                    "Answer": "b. Boiled water"
+                  },
+                  {
+                    "Title": "Which of these activities involves the use of water?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Drinking | B) b. Bathing | C) c. Washing | D) d. All of these",
+                    "Answer": "d. All of these"
+                  },
+                  {
+                    "Title": "Which of the following statements is incorrect?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. We should turn off the taps after using the water. | B) b. Washing dishes with running water. | C) c. Taking a short shower. | D) d. Do not let your bucket or tub overflow.",
+                    "Answer": "b. Washing dishes with running water."
+                  },
+                  {
+                    "Title": "_______________ is a method to clean and purify water.",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Steaming | B) b. Freezing | C) c. Boiling | D) d. Straining",
+                    "Answer": "c. Boiling"
+                  }
+                ]
+              },
+              {
+                "type": "True or False",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "Water is necessary for all life forms.",
+                    "Header": "Write True or False for the statements given below.",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "Drinking water should be pure and clean.",
+                    "Header": "Write True or False for the statements given below.",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "Filtered water is not safe for drinking.",
+                    "Header": "Write True or False for the statements given below.",
+                    "Option": "",
+                    "Answer": "F"
+                  },
+                  {
+                    "Title": "Water changes into ice on heating and water vapour on cooling.",
+                    "Header": "Write True or False for the statements given below.",
+                    "Option": "",
+                    "Answer": "F"
+                  },
+                  {
+                    "Title": "Water vapour is formed when water present in rivers, lakes, and seas heated up due to sunlight.",
+                    "Header": "Write True or False for the statements given below.",
+                    "Option": "",
+                    "Answer": "T"
+                  }
+                ]
+              },
+              {
+                "type": "\tShort answer type questions\t",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "List some uses of water.",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Water is used for drinking, washing clothes, cleaning utensils, mopping the floor, bathing, cooking food, extinguishing fire, watering plants, transportation, etc."
+                  },
+                  {
+                    "Title": "Name a few sources of water.",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Rainwater is the main source of water on earth. Ponds, lakes, rivers, seas, oceans, wells and hand pumps are sources of water."
+                  },
+                  {
+                    "Title": "How can we purify water?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "We can purify water by boiling or filtering it."
+                  },
+                  {
+                    "Title": "Why should we not drink water directly from taps?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "We should not drink water directly from taps because it may contain germs which may make us ill."
+                  },
+                  {
+                    "Title": "What would happen if we drink dirty or impure water?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "If we drink dirty or impure water, we may be infected by water-borne diseases like jaundice, cholera, typhoid, etc."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Chapter_name": "Ch-16. Rocks And Minerals",
+            "Questions_type": [
+              {
+                "type": "Tick the correct answers",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "Which of these is a soft rock?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Granite | B) b. Coal | C) c. Marble | D) d. Diamond",
+                    "Answer": "b. Coal"
+                  },
+                  {
+                    "Title": "The monument shown below is made up of which rock?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Limestone | B) b. Granite | C) c. Marble | D) d. Sandstone",
+                    "Answer": "d. Sandstone"
+                  },
+                  {
+                    "Title": "Which of the following rocks is used to make blackboard?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Coal | B) b. Limestone | C) c. Slate | D) d. Marble",
+                    "Answer": "c. Slate"
+                  },
+                  {
+                    "Title": "__________ is the hardest mineral, while ________ is the softest one.",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Sandstone, coal | B) b. Diamond, talc | C) c. Limestone, coal | D) d. Marble, graphite",
+                    "Answer": "b. Diamond, talc"
+                  },
+                  {
+                    "Title": "Which of the following statements is incorrect regarding minerals?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Diamond is the hardest mineral and is used to make beautiful jewellery. | B) b. Talc is a soft mineral that is used to make talcum powder. | C) c. Quartz is a mineral used to make clocks and watches. | D) d. Limestone is a soft mineral that makes up the lead in your pencil.",
+                    "Answer": "d. Limestone is a soft mineral that makes up the lead in your pencil."
+                  }
+                ]
+              },
+              {
+                "type": "True or False",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "There are many types of rocks found on the earth.",
+                    "Header": "Write True or False for the statements given below.",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "All the rocks are of the same colour.",
+                    "Header": "Write True or False for the statements given below.",
+                    "Option": "",
+                    "Answer": "F"
+                  },
+                  {
+                    "Title": "The Taj Mahal is made of grey marble.",
+                    "Header": "Write True or False for the statements given below.",
+                    "Option": "",
+                    "Answer": "F"
+                  },
+                  {
+                    "Title": "Mica and quartz are different types of gemstones.",
+                    "Header": "Write True or False for the statements given below.",
+                    "Option": "",
+                    "Answer": "F"
+                  },
+                  {
+                    "Title": "Coal is a hard rock.",
+                    "Header": "Write True or False for the statements given below.",
+                    "Option": "",
+                    "Answer": "F"
+                  }
+                ]
+              },
+              {
+                "type": "Fill in the blanks",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "_____ is available in other colours such as white, black, grey, green and pink.",
+                    "Header": "Fill in the blanks. (slate lead Marble granite diamonds)",
+                    "Option": "",
+                    "Answer": "Marble"
+                  },
+                  {
+                    "Title": "Large slabs of _____ are extremely hard and are used for making floors.",
+                    "Header": "Fill in the blanks. (slate lead Marble granite diamonds)",
+                    "Option": "",
+                    "Answer": "granite"
+                  },
+                  {
+                    "Title": "Blackboards are made from _____ , a grey rock that can be cut into thin slices.",
+                    "Header": "Fill in the blanks. (slate lead Marble granite diamonds)",
+                    "Option": "",
+                    "Answer": "slate"
+                  },
+                  {
+                    "Title": "There are many uses of _____ , including jewellery and glass cutter.",
+                    "Header": "Fill in the blanks. (slate lead Marble granite diamonds)",
+                    "Option": "",
+                    "Answer": "diamonds"
+                  },
+                  {
+                    "Title": "The _____ of a pencil is made of graphite.",
+                    "Header": "Fill in the blanks. (slate lead Marble granite diamonds)",
+                    "Option": "",
+                    "Answer": "lead"
+                  }
+                ]
+              },
+              {
+                "type": "\tShort answer type questions\t",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "What are rocks? Give some examples.",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Rocks are natural substances which are composed of minerals. Granite, marble, sandstone, coal, limestone and slate are some examples of rocks."
+                  },
+                  {
+                    "Title": "Marble",
+                    "Header": "List the uses of the following rocks:",
+                    "Option": "",
+                    "Answer": "Marble is used to make statues and floors."
+                  },
+                  {
+                    "Title": "Granite",
+                    "Header": "List the uses of the following rocks:",
+                    "Option": "",
+                    "Answer": "Granite is used to make floors."
+                  },
+                  {
+                    "Title": "Limestone",
+                    "Header": "List the uses of the following rocks:",
+                    "Option": "",
+                    "Answer": "Limestone is used to make chalk to write on blackboards."
+                  },
+                  {
+                    "Title": "What are minerals? Give two examples.",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Minerals are substances that occur naturally under the earth's surface. It makes up rocks. Mica and quartz are two examples of minerals."
+                  },
+                  {
+                    "Title": "What are gemstones? Give two examples.",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Gemstones are minerals. They are cut into unique shapes and polished. Emeralds and diamonds are two examples of gemstones."
+                  },
+                  {
+                    "Title": "Graphite",
+                    "Header": "List the uses of the following minerals:",
+                    "Option": "",
+                    "Answer": "Graphite is used to make leads of pencils."
+                  },
+                  {
+                    "Title": "Talc",
+                    "Header": "List the uses of the following minerals:",
+                    "Option": "",
+                    "Answer": "Talc is used to make talcum powder."
+                  },
+                  {
+                    "Title": "Quartz",
+                    "Header": "List the uses of the following minerals:",
+                    "Option": "",
+                    "Answer": "Quartz is used to make scientific instruments."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Chapter_name": "Ch-17. Means of Transport",
+            "Questions_type": [
+              {
+                "type": "Tick the correct answers",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "Which mode of transport will you use for travelling within the country over long distances?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Roadways | B) b. Railways | C) c. Airways",
+                    "Answer": "b. Railways"
+                  },
+                  {
+                    "Title": "Which is the fastest and most expensive means of transport?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Railways | B) b. Roadways | C) c. Airways",
+                    "Answer": "c. Airways"
+                  },
+                  {
+                    "Title": "For travelling short distances within the city, which mode of transportation is the most suitable?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Railways | B) b. Roadways | C) c. Airways",
+                    "Answer": "b. Roadways"
+                  },
+                  {
+                    "Title": "Which is the most suitable mode of transportation for travelling across seas and oceans?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Aeroplane | B) b. Train | C) c. Ship",
+                    "Answer": "c. Ship"
+                  },
+                  {
+                    "Title": "The submarine is a means of _____________.",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. air transport | B) b. water transport | C) c. rail transport",
+                    "Answer": "b. water transport"
+                  }
+                ]
+              },
+              {
+                "type": "True or False",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "Cars, bicycles, bikes and scooters are very popular means of water transportation.",
+                    "Header": "Write True or False for the statements given below.",
+                    "Option": "",
+                    "Answer": "F"
+                  },
+                  {
+                    "Title": "We usually use a bicycle to travel short distances.",
+                    "Header": "Write True or False for the statements given below.",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "A train, car or bus can be used to travel between two cities.",
+                    "Header": "Write True or False for the statements given below.",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "Air travel is the fastest mode of transportation, but it is also the most expensive means of transport.",
+                    "Header": "Write True or False for the statements given below.",
+                    "Option": "",
+                    "Answer": "T"
+                  },
+                  {
+                    "Title": "Ships, ferries and boats are various means of land transport.",
+                    "Header": "Write True or False for the statements given below.",
+                    "Option": "",
+                    "Answer": "F"
+                  }
+                ]
+              },
+              {
+                "type": "\tShort answer type questions\t",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "What is meant by means of transport?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Different types of vehicles used to carry people and goods from one place to another are called means of transport."
+                  },
+                  {
+                    "Title": "Land transport",
+                    "Header": "Write short notes on:",
+                    "Option": "",
+                    "Answer": "Land transport includes vehicles that run on road. Roadways and railways are two types of land transport."
+                  },
+                  {
+                    "Title": "Air transport",
+                    "Header": "Write short notes on:",
+                    "Option": "",
+                    "Answer": "Air transport is the means of transport that move in the air. It is the fastest and the most expensive means of transport."
+                  },
+                  {
+                    "Title": "Water transport",
+                    "Header": "Write short notes on:",
+                    "Option": "",
+                    "Answer": "Water transport includes those means of transport that run on or inside water. It is the most ancient means of transport."
+                  },
+                  {
+                    "Title": "How is rail transport different from road transport?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Rail transport includes trains which run on railway tracks, while road transport includes vehicles like cars, buses, bicycles, motorcycles, auto rickshaws etc. that run on roads."
+                  },
+                  {
+                    "Title": "What is the difference between public and personal transport?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Public transport includes trains, buses and aeroplanes, while private transport includes cars, bikes, bicycles and scooters."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Chapter_name": "Ch-18. Let\u2019s Communicate",
+            "Questions_type": [
+              {
+                "type": "Tick the correct answers",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "Which of these is the fastest means of communication?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Telephone | B) b. Magazine | C) c. Radio",
+                    "Answer": "a. Telephone"
+                  },
+                  {
+                    "Title": "Which of these is a postal means of communication?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. SMS | B) b. Letter | C) c. E-mail",
+                    "Answer": "b. Letter"
+                  },
+                  {
+                    "Title": "Which of these is the slowest means of communication?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Postcard | B) b. Telephone | C) c. E-mail",
+                    "Answer": "a. Postcard"
+                  },
+                  {
+                    "Title": "Which of the following is correct regarding the means of mass communication?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Communicating over the telephone allows us to listen as well as speak. | B) b. The fax machine works with the help of the Internet. | C) c. The oldest form of communication is email.",
+                    "Answer": "a. Communicating over the telephone allows us to listen as well as speak."
+                  },
+                  {
+                    "Title": "Which of the following means of communication can be carried anywhere?",
+                    "Header": "Tick (\u2713) the correct answer",
+                    "Option": "A) a. Telephone | B) b. Newspaper | C) c. Mobile phone",
+                    "Answer": "c. Mobile phone"
+                  }
+                ]
+              },
+              {
+                "type": "Fill in the blanks",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "The _____ allows us to speak and listen at the same time.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "telephone"
+                  },
+                  {
+                    "Title": "We can send letters or photos by dialling another person\u2019s number using a _____ attached to the telephone.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "fax machine"
+                  },
+                  {
+                    "Title": "A _____ , a magazine, or a book is a printed form of communication.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "newspaper"
+                  },
+                  {
+                    "Title": "There are many types of programs broadcast on _____ , including news, sports, serials, movies and so on.",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "television"
+                  },
+                  {
+                    "Title": "Smartphones, computers and other devices are used to send and receive _____ .",
+                    "Header": "Fill in the blanks.",
+                    "Option": "",
+                    "Answer": "messages"
+                  }
+                ]
+              },
+              {
+                "type": "\tShort answer type questions\t",
+                "subject_name": "Environment Studies",
+                "Questions": [
+                  {
+                    "Title": "What is communication?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Communication is the process by which we convey our messages or express our feelings to others."
+                  },
+                  {
+                    "Title": "How did people communicate in earlier days?",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "In earlier days, people used to communicate through trained pigeons or runners that moved from one place to another in order to send and receive messages."
+                  },
+                  {
+                    "Title": "Name a few modern means of communication we use today.",
+                    "Header": "Answer the following questions.",
+                    "Option": "",
+                    "Answer": "Radio, newspaper, magazine, telephone, computer and internet are modern means of communication we use today."
+                  },
+                  {
+                    "Title": "Landline phone and mobile phone",
+                    "Header": "Differentiate between:",
+                    "Option": "",
+                    "Answer": "Landline phone: A telephone or landline phone is a rapid means of audio communication. Mobile phone: Mobile phone is a wireless means of communication that can be carried any where. We can also send and receive messages (SMS), play games, surf the internet and click photos using a mobile phone."
+                  },
+                  {
+                    "Title": "Letter and email",
+                    "Header": "Differentiate between:",
+                    "Option": "",
+                    "Answer": "Letter: Letters were the only way to communicate in the earliest times. We put them in an envelop, write the address and drop them in the mailbox. 17 Email: Email is a means of modern communication which is sent via computer and the internet."
+                  },
+                  {
+                    "Title": "Television and radio",
+                    "Header": "Differentiate between:",
+                    "Option": "",
+                    "Answer": "Television: Television is a means of audio-visual communication. It receives signals from broadcasting stations. Radio: Radio is a means of audio communication. We can listen to it to stay connected and well informed."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
